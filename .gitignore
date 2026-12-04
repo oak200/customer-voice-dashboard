@@ -1,0 +1,14 @@
+# Power BI local files
+.pbi/
+*.abf
+*.pbix
+localSettings.json
+cache.abf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# private notes
+rename-map.md

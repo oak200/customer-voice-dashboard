@@ -12,9 +12,9 @@ from datetime import datetime, timedelta, timezone
 
 import pandas as pd
 import requests
-from google_play_scraper import Sort, reviews
+from google_play_scraper import Sort, app, reviews
 
-from store import read_months, write_months
+from store import DATA, read_months, write_months
 
 APPS = [
     # brand, App Store id, Google Play package
@@ -85,6 +85,26 @@ def play(brand, package, since, now):
     return [r for r in rows if pd.Timestamp(r["review_date"]) >= since]
 
 
+def store_ratings(today):
+    """Today's headline rating and rating count for each app, as shown in the store."""
+    ids = ",".join(a[1] for a in APPS)
+    r = requests.get(f"https://itunes.apple.com/lookup?id={ids}&country=us", timeout=30)
+    r.raise_for_status()
+    apple_info = {str(x["trackId"]): x for x in r.json()["results"]}
+    rows = []
+    for brand, app_id, package in APPS:
+        a = apple_info[app_id]
+        rows.append({"snapshot_date": today, "brand": brand, "platform": "App Store",
+                     "store_rating": round(a["averageUserRating"], 3), "rating_count": a["userRatingCount"]})
+        p = app(package, lang="en", country="us")
+        rows.append({"snapshot_date": today, "brand": brand, "platform": "Google Play",
+                     "store_rating": round(p["score"], 3), "rating_count": p["ratings"]})
+    path = DATA / "apps.csv"
+    old = pd.read_csv(path) if path.exists() else pd.DataFrame()
+    df = pd.concat([old, pd.DataFrame(rows)]).drop_duplicates(["snapshot_date", "brand", "platform"], keep="last")
+    df.sort_values(["snapshot_date", "brand", "platform"]).to_csv(path, index=False, lineterminator="\n")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--backfill-days", type=int, default=90)
@@ -111,6 +131,7 @@ def main():
     df = df.drop_duplicates(["platform", "review_id"], keep="last")
     df = df.sort_values(["review_date", "platform", "brand", "review_id"]).reset_index(drop=True)
     write_months("reviews", df, "review_date")
+    store_ratings(now[:10])
     print(f"reviews: {before} -> {len(df)} ({len(df) - before:+})")
 
 

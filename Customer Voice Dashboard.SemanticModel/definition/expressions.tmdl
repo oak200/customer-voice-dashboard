@@ -1,0 +1,7 @@
+expression BaseUrl = "https://raw.githubusercontent.com/oak200/customer-voice-dashboard/main/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 04d8dc17-cc1c-597d-843c-6721b3367487
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

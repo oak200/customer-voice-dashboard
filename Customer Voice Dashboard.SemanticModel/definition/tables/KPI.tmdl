@@ -1,0 +1,254 @@
+table KPI
+	lineageTag: f647a9c4-53f0-5b4e-8d07-a562ee12782c
+
+	measure 'Review Count' = COUNTROWS('Reviews')
+		formatString: #,0
+		displayFolder: Reviews
+		lineageTag: 39301408-a480-5a8e-9547-1c9da55742a0
+
+	measure 'Avg Stars' = AVERAGE('Reviews'[Rating])
+		formatString: 0.00
+		displayFolder: Reviews
+		lineageTag: 01f32f4d-8b94-5e83-81bf-2cbb0411fdbf
+
+	measure 'Negative Share' = DIVIDE(CALCULATE([Review Count], 'Reviews'[Rating] <= 2), [Review Count])
+		formatString: 0%
+		displayFolder: Reviews
+		lineageTag: dee473d3-b7b0-54f2-b169-d810d136d504
+
+	measure 'Positive Share' = DIVIDE(CALCULATE([Review Count], 'Reviews'[Rating] >= 4), [Review Count])
+		formatString: 0%
+		displayFolder: Reviews
+		lineageTag: 52725cee-d057-54e2-877d-bf40bb186202
+
+	measure 'Avg Sentiment' = AVERAGE('Reviews'[Sentiment])
+		formatString: +0.00;-0.00;0.00
+		displayFolder: Reviews
+		lineageTag: 7a9e33ac-e7ae-503f-a72e-734ed8882e00
+
+	measure 'Leaving Share' = DIVIDE(CALCULATE([Review Count], 'Reviews'[Says Leaving] = TRUE()), [Review Count])
+		formatString: 0.0%
+		displayFolder: Reviews
+		lineageTag: a27ab540-8829-522f-8980-50d0bda02138
+
+	measure 'Member Share' = DIVIDE(CALCULATE([Review Count], 'Reviews'[Member] = TRUE()), [Review Count])
+		formatString: 0.0%
+		displayFolder: Reviews
+		lineageTag: 0345ed21-1a7f-52b0-93eb-aaa148d4fdf5
+
+	measure 'Long-time Share' = DIVIDE(CALCULATE([Review Count], 'Reviews'[Long-time Customer] = TRUE()), [Review Count])
+		formatString: 0.0%
+		displayFolder: Reviews
+		lineageTag: 9cf02e4f-9472-5278-a231-2ecba05ca379
+
+	measure 'Play Reviews' = CALCULATE([Review Count], 'Reviews'[Platform] = "Google Play")
+		formatString: #,0
+		displayFolder: Replies
+		lineageTag: 8280a2eb-efe6-521f-8103-518f20634a7b
+
+	measure 'Reply Rate' =
+			VAR AllPlay = [Play Reviews]
+			VAR Answered = CALCULATE([Play Reviews], 'Reviews'[Replied] = TRUE()) + 0
+			RETURN
+			    IF(AllPlay > 0, DIVIDE(Answered, AllPlay))
+		formatString: 0.0%
+		displayFolder: Replies
+		lineageTag: c072c8cd-2cd1-5fe1-b657-ed6f980e46e4
+
+	measure 'Median Reply Hours' = MEDIAN('Reviews'[Reply Hours])
+		formatString: #,0.0
+		displayFolder: Replies
+		lineageTag: ab936c62-09a8-545e-aab0-3cbbc24c3ed3
+
+	measure 'Store Rating' =
+			VAR LatestDay = CALCULATE(MAX('Apps'[Snapshot Date]), ALL('Apps'[Snapshot Date]))
+			RETURN
+			    CALCULATE(
+			        DIVIDE(SUMX('Apps', 'Apps'[Headline Rating] * 'Apps'[Rating Count]), SUM('Apps'[Rating Count])),
+			        'Apps'[Snapshot Date] = LatestDay
+			    )
+		formatString: 0.00
+		displayFolder: Store
+		lineageTag: 3bb88db9-a9ca-5cf2-8445-5b6818001d50
+
+	measure 'Rating Gap' = [Store Rating] - [Avg Stars]
+		formatString: 0.00
+		displayFolder: Store
+		lineageTag: c1e202bc-f896-581b-afa8-514a251e1aef
+
+	measure 'Theme Reviews' = DISTINCTCOUNT('Review Themes'[Review Key])
+		formatString: #,0
+		displayFolder: Themes
+		lineageTag: 5692146c-b046-5fe8-aede-3a282e171cbc
+
+	measure 'Theme Share' = DIVIDE([Theme Reviews], CALCULATE([Review Count], REMOVEFILTERS('Themes')))
+		formatString: 0%
+		displayFolder: Themes
+		lineageTag: 284ab910-1b50-5460-ba87-58c591fe39c8
+
+	measure 'Segment Share' = DIVIDE([Review Count], CALCULATE([Review Count], REMOVEFILTERS('Segments')))
+		formatString: 0%
+		displayFolder: Segments
+		lineageTag: b33dba35-43bb-51aa-a0a5-c262e5e7f178
+
+	measure 'Top Theme' =
+			VAR Ranked = TOPN(1, FILTER(ALL('Themes'[Theme]), [Theme Reviews] > 0), [Theme Reviews], DESC)
+			RETURN
+			    MAXX(Ranked, 'Themes'[Theme])
+		displayFolder: Segments
+		lineageTag: cc4e5e99-9942-53d0-ab5a-eb3025dec0be
+
+	measure 'Example Quote' =
+			VAR Best = TOPN(1, FILTER('Reviews', 'Reviews'[Quotable] = TRUE()), 'Reviews'[Thumbs Up], DESC, 'Reviews'[Review Date], DESC)
+			VAR Quote = MAXX(Best, 'Reviews'[Review])
+			RETURN
+			    IF(ISBLANK(Quote), "No quotable review for this selection.", UNICHAR(8220) & Quote & UNICHAR(8221))
+		displayFolder: Segments
+		lineageTag: e6f5969b-9026-5077-8652-8c1100f747d8
+
+	measure 'Quote Source' =
+			VAR Best = TOPN(1, FILTER('Reviews', 'Reviews'[Quotable] = TRUE()), 'Reviews'[Thumbs Up], DESC, 'Reviews'[Review Date], DESC)
+			RETURN
+			    MAXX(
+			        Best,
+			        'Reviews'[Brand] & "  ·  " & 'Reviews'[Stars] & "  ·  " & 'Reviews'[Platform] & "  ·  " & FORMAT('Reviews'[Date], "d mmm yyyy")
+			            & IF('Reviews'[Thumbs Up] > 0, "  ·  " & 'Reviews'[Thumbs Up] & " found it helpful", "")
+			    )
+		displayFolder: Segments
+		lineageTag: 7d7c7d0a-af28-57d0-b396-eb8cf993a2a1
+
+	measure 'Last Refreshed' =
+			VAR T = CALCULATE(MAX('Reviews'[Collected At]), REMOVEFILTERS())
+			RETURN
+			    "Refreshed " & FORMAT(T, "d mmm yyyy, hh:nn") & " UTC"
+		displayFolder: Page text
+		lineageTag: 1ba6f7b4-61ba-5ea3-9dad-203c943a6912
+
+	measure 'Page Context' =
+			VAR BrandText = IF(ISFILTERED('Brands'[Brand]), CONCATENATEX(VALUES('Brands'[Brand]), 'Brands'[Brand], ", ", 'Brands'[Brand], ASC), "All brands")
+			VAR StoreText = IF(ISFILTERED('Platforms'[Platform]), CONCATENATEX(VALUES('Platforms'[Platform]), 'Platforms'[Platform], ", ", 'Platforms'[Platform], ASC), "both stores")
+			VAR FirstDay = MIN('Reviews'[Date])
+			VAR LastDay = MAX('Reviews'[Date])
+			VAR Span = IF(ISBLANK(FirstDay), "no reviews", FORMAT(FirstDay, "d mmm") & " to " & FORMAT(LastDay, "d mmm yyyy"))
+			RETURN
+			    BrandText & "   ·   " & StoreText & "   ·   " & Span & "   ·   " & [Last Refreshed]
+		displayFolder: Page text
+		lineageTag: f3fe6934-fc47-55d3-b32f-546a746fda38
+
+	measure 'Listed Text' = FORMAT(CALCULATE([Review Count], 'Reviews'[Quotable] = TRUE()), "#,0") & " reviews listed"
+		displayFolder: Page text
+		lineageTag: efe70a3b-b764-5d30-90fc-ea29380dc34f
+
+	measure 'Review Count Sub' = "Since " & FORMAT(MIN('Reviews'[Date]), "d mmm yyyy")
+		displayFolder: Page text
+		lineageTag: c82b8fa0-3e82-5c11-a7e6-390067af748a
+
+	measure 'Avg Stars Sub' = "Sentiment score " & FORMAT([Avg Sentiment], "+0.00;-0.00")
+		displayFolder: Page text
+		lineageTag: 595decbb-782c-577d-8079-054c6315d819
+
+	measure 'Store Rating Sub' = "Gap of " & FORMAT([Rating Gap], "0.0") & " stars to written reviews"
+		displayFolder: Page text
+		lineageTag: ddf83ac0-7bb6-5471-a1cf-58b5252fc98c
+
+	measure 'Negative Share Sub' = FORMAT([Positive Share], "0%") & " give 4 or 5 stars"
+		displayFolder: Page text
+		lineageTag: 84794093-6f13-5a82-83a8-d462326c7401
+
+	measure 'Leaving Share Sub' = FORMAT(CALCULATE([Review Count], 'Reviews'[Says Leaving] = TRUE()), "#,0") & " reviews"
+		displayFolder: Page text
+		lineageTag: 15cac207-9950-5161-ba89-1f63dd060c8b
+
+	measure 'Min Store Rating' = MINX(VALUES('Brands'[Brand]), [Store Rating])
+		formatString: 0.0
+		displayFolder: Insights
+		lineageTag: a8cf852c-62eb-584d-93e5-2ae95d4be9fa
+
+	measure 'Max Store Rating' = MAXX(VALUES('Brands'[Brand]), [Store Rating])
+		formatString: 0.0
+		displayFolder: Insights
+		lineageTag: 5b4f09e1-553b-519c-ad58-e34bfc3b8037
+
+	measure 'Insight 1 Value' = FORMAT([Store Rating], "0.0") & " in the store, " & FORMAT([Avg Stars], "0.0") & " in reviews"
+		displayFolder: Insights
+		lineageTag: c13069a1-e59f-5388-bafd-3e22cdc42549
+
+	measure 'Insight 1 Text' = "Every app shows a headline rating between " & FORMAT([Min Store Rating], "0.0") & " and " & FORMAT([Max Store Rating], "0.0") & ". Written reviews average " & FORMAT([Avg Stars], "0.0") & " stars, and " & FORMAT([Negative Share], "0%") & " give 1 or 2. Happy customers tap five stars and move on; unhappy ones write. The written reviews are where the problems are."
+		displayFolder: Insights
+		lineageTag: d0783607-3f83-5a1f-84fa-3434531aeb66
+
+	measure 'Top Reply Brand' = MAXX(TOPN(1, VALUES('Brands'[Brand]), [Reply Rate], DESC), 'Brands'[Brand])
+		displayFolder: Insights
+		lineageTag: f51af7f2-798a-505b-af38-1af7d7fc06d3
+
+	measure 'Top Reply Rate' =
+			VAR B = [Top Reply Brand]
+			RETURN
+			    CALCULATE([Reply Rate], 'Brands'[Brand] = B)
+		formatString: 0%
+		displayFolder: Insights
+		lineageTag: cee26f36-2989-57a3-9c9b-f8541d9aa1b1
+
+	measure 'Other Reply Rate' =
+			VAR B = [Top Reply Brand]
+			RETURN
+			    CALCULATE([Reply Rate], 'Brands'[Brand] <> B)
+		formatString: 0.0%
+		displayFolder: Insights
+		lineageTag: cd7a031e-ffe1-5b46-851d-63174d6b6e8b
+
+	measure 'Insight 2 Value' = FORMAT(1 - [Reply Rate], "0%") & " get no reply"
+		displayFolder: Insights
+		lineageTag: 64fed87c-8c27-5a4d-8541-3e25f712de56
+
+	measure 'Insight 2 Text' = "On Google Play, " & [Top Reply Brand] & " replies to " & FORMAT([Top Reply Rate], "0%") & " of its reviews. The other three together reply to " & FORMAT([Other Reply Rate], "0.0%") & ". A reply to a 1-star review is a free chance to win back a customer, and other shoppers read it too."
+		displayFolder: Insights
+		lineageTag: 420e8170-7b56-5206-8c18-ddd3a1a9ac6d
+
+	measure 'Members Leaving' = CALCULATE([Leaving Share], 'Segments'[Segment] = "Members who feel short-changed")
+		formatString: 0%
+		displayFolder: Insights
+		lineageTag: 370dcea2-be90-5418-a15b-f99d4a8f00e4
+
+	measure 'Others Leaving' = CALCULATE([Leaving Share], 'Reviews'[Rating] <= 2, 'Segments'[Segment] <> "Members who feel short-changed")
+		formatString: 0%
+		displayFolder: Insights
+		lineageTag: 19d6c876-6ceb-5813-bb35-482d596bf344
+
+	measure 'Members Long-time' = CALCULATE([Long-time Share], 'Segments'[Segment] = "Members who feel short-changed")
+		formatString: 0%
+		displayFolder: Insights
+		lineageTag: 89369dcb-6987-5a90-9d99-6b745e5cd59f
+
+	measure 'Others Long-time' = CALCULATE([Long-time Share], 'Reviews'[Rating] <= 2, 'Segments'[Segment] <> "Members who feel short-changed")
+		formatString: 0%
+		displayFolder: Insights
+		lineageTag: bc818c64-0b9c-5b4b-82c2-7a7514620b9f
+
+	measure 'Insight 3 Value' = FORMAT(DIVIDE([Members Leaving], [Others Leaving]), "0.0") & "x as likely to leave"
+		displayFolder: Insights
+		lineageTag: 55f895e2-eb55-504e-94fd-0297aca60786
+
+	measure 'Insight 3 Text' = "Unhappy members of DashPass, Uber One, Instacart+ and Grubhub+ talk about deleting the app or switching in " & FORMAT([Members Leaving], "0%") & " of their reviews, against " & FORMAT([Others Leaving], "0%") & " for other complaints. " & FORMAT([Members Long-time], "0%") & " say they have been customers for years (" & FORMAT([Others Long-time], "0%") & " for others). These are the customers worth the most, and the easiest to lose."
+		displayFolder: Insights
+		lineageTag: 0f71e636-4c6c-5aa5-97eb-167832ef6e3c
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: e8f89e5a-050c-5576-88a3-f31066f40442
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	partition KPI = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Value = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,40 @@
+table Segments
+	lineageTag: 0dc6c67f-412d-572f-a24c-c2390f3e3ef7
+
+	column Segment
+		dataType: string
+		lineageTag: dcf0641b-6053-58fe-8f3b-364de1b03721
+		summarizeBy: none
+		sourceColumn: Segment
+		sortByColumn: 'Segment Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Segment Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 413e3815-1177-5661-8cff-80e00b6315e0
+		summarizeBy: none
+		sourceColumn: Segment Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: e2d598a3-5b20-52c2-bc2d-e40b9fd2bdca
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Segments = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Segment = text, #"Segment Order" = Int64.Type, Description = text], {{"Happy customers", 1, "4 or 5 stars: it works, it's easy, the deals are good"}, {"Mixed feelings", 2, "3 stars, or no clear complaint"}, {"Chasing a refund", 3, "Charged for an order that went wrong, and fighting to get the money back"}, {"Let down by the delivery", 4, "Late, cold, missing or wrong food, or a problem with the driver"}, {"Priced out", 5, "Fees, prices and promos that don't apply"}, {"Members who feel short-changed", 6, "Paying for DashPass, Uber One, Instacart+ or Grubhub+ and unhappy"}, {"Fighting the app", 7, "Bugs, crashes, log-in trouble and locked accounts"}, {"Other complaints", 8, "1 or 2 stars, usually a short rant with no detail"}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,61 @@
+table Apps
+	lineageTag: e1079413-84a4-5e31-aa83-d469946550f8
+
+	column 'Snapshot Date'
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: fa3035fd-f022-5105-80d3-88f0b8b60996
+		summarizeBy: none
+		sourceColumn: Snapshot Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Brand
+		dataType: string
+		lineageTag: e3292bd9-080a-5ae2-aa75-67842a18a09a
+		summarizeBy: none
+		sourceColumn: Brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column Platform
+		dataType: string
+		lineageTag: b8f7e63b-0783-5fa7-adcb-38eb8c9a84f1
+		summarizeBy: none
+		sourceColumn: Platform
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Headline Rating'
+		dataType: double
+		formatString: 0.00
+		lineageTag: 32f980ed-6e4e-51f8-9460-0901150e4279
+		summarizeBy: none
+		sourceColumn: Headline Rating
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rating Count'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2fb828ed-575c-5b65-94a1-ba4026129bfb
+		summarizeBy: none
+		sourceColumn: Rating Count
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Apps = m
+		mode: import
+		source =
+				let
+				    Opts = [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv],
+				    Raw = Table.PromoteHeaders(Csv.Document(Web.Contents(BaseUrl, [RelativePath = "data/apps.csv"]), Opts), [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Raw, {{"snapshot_date", type date}, {"store_rating", type number}, {"rating_count", Int64.Type}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"snapshot_date", "Snapshot Date"}, {"brand", "Brand"}, {"platform", "Platform"}, {"store_rating", "Headline Rating"}, {"rating_count", "Rating Count"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table
+

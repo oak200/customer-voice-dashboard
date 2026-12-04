@@ -1,0 +1,229 @@
+table Reviews
+	lineageTag: 66c1859b-9be0-56f1-bb0f-6c821ceee05b
+
+	column 'Review Key'
+		dataType: string
+		isHidden
+		lineageTag: 52596ea2-44da-5fb2-8649-08fa25971de5
+		summarizeBy: none
+		sourceColumn: Review Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column Platform
+		dataType: string
+		lineageTag: 0d9f7165-298b-5653-a84d-bf772f23b6b8
+		summarizeBy: none
+		sourceColumn: Platform
+
+		annotation SummarizationSetBy = Automatic
+
+	column Brand
+		dataType: string
+		lineageTag: 6e92912f-57f8-5404-8d4d-6b27b0d565af
+		summarizeBy: none
+		sourceColumn: Brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Review Date'
+		dataType: dateTime
+		formatString: d mmm yyyy hh:nn
+		lineageTag: 84eb2204-7ffb-5607-95ce-952a01f7400b
+		summarizeBy: none
+		sourceColumn: Review Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: f5ed5a32-3187-53c9-9df0-ad9215a280ab
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Rating
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a1d8bed-c43d-5397-9b95-133d6b34d113
+		summarizeBy: none
+		sourceColumn: Rating
+
+		annotation SummarizationSetBy = Automatic
+
+	column Stars
+		dataType: string
+		lineageTag: a1176736-ddd1-58f9-9851-420b765e0dff
+		summarizeBy: none
+		sourceColumn: Stars
+		sortByColumn: Rating
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'App Version'
+		dataType: string
+		lineageTag: b6150142-7256-576b-bf43-5932acbaada4
+		summarizeBy: none
+		sourceColumn: App Version
+
+		annotation SummarizationSetBy = Automatic
+
+	column Title
+		dataType: string
+		lineageTag: 1797b376-c358-5d2a-a68d-e576bf147221
+		summarizeBy: none
+		sourceColumn: Title
+
+		annotation SummarizationSetBy = Automatic
+
+	column Review
+		dataType: string
+		lineageTag: 5de44441-f75b-52ce-af7e-808cc99dd79b
+		summarizeBy: none
+		sourceColumn: Review
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Thumbs Up'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 5bb24412-0b6f-5380-97ba-d28427506464
+		summarizeBy: none
+		sourceColumn: Thumbs Up
+
+		annotation SummarizationSetBy = Automatic
+
+	column Replied
+		dataType: boolean
+		lineageTag: 5cf0612d-7bd6-555a-8eca-dcbe007d8907
+		summarizeBy: none
+		sourceColumn: Replied
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Reply Hours'
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 3a1ffc6b-0453-5020-b159-cf276282d74b
+		summarizeBy: none
+		sourceColumn: Reply Hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Collected At'
+		dataType: dateTime
+		isHidden
+		formatString: d mmm yyyy hh:nn
+		lineageTag: f87560a7-812b-5701-b2ed-f8cc06edfd67
+		summarizeBy: none
+		sourceColumn: Collected At
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sentiment
+		dataType: double
+		formatString: +0.00;-0.00;0.00
+		lineageTag: dfa1583e-def7-5087-9bba-58e94955f173
+		summarizeBy: none
+		sourceColumn: Sentiment
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sentiment Label'
+		dataType: string
+		lineageTag: 369d3121-f3bb-5399-8ea0-efcf684a9b8c
+		summarizeBy: none
+		sourceColumn: Sentiment Label
+
+		annotation SummarizationSetBy = Automatic
+
+	column Words
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8167e7a3-7978-5f75-8472-100befb59430
+		summarizeBy: none
+		sourceColumn: Words
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Long-time Customer'
+		dataType: boolean
+		lineageTag: dc693c22-2e27-5d01-bbfd-61c6e157d360
+		summarizeBy: none
+		sourceColumn: Long-time Customer
+
+		annotation SummarizationSetBy = Automatic
+
+	column Member
+		dataType: boolean
+		lineageTag: 4073274b-5eba-5401-98a0-acb978478267
+		summarizeBy: none
+		sourceColumn: Member
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Says Leaving'
+		dataType: boolean
+		lineageTag: ee30dcd9-d2c6-54ad-bd47-c3b32080d23a
+		summarizeBy: none
+		sourceColumn: Says Leaving
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Theme Count'
+		dataType: int64
+		formatString: #,0
+		lineageTag: db4ad356-af61-5b92-b397-e7b8ccede60c
+		summarizeBy: none
+		sourceColumn: Theme Count
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segment
+		dataType: string
+		lineageTag: 2f11a192-4355-582e-b7d3-e951983cfacc
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quotable
+		dataType: boolean
+		lineageTag: c061ef10-a0aa-5e7c-8920-cb78c21f0de5
+		summarizeBy: none
+		sourceColumn: Quotable
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Reviews = m
+		mode: import
+		source =
+				let
+				    Opts = [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv],
+				    Load = (path as text) as table =>
+				        Table.PromoteHeaders(Csv.Document(Web.Contents(BaseUrl, [RelativePath = path]), Opts), [PromoteAllScalars = true]),
+				    Months = Load("data/manifest.csv")[month],
+				    LoadAll = (kind as text) as table => Table.Combine(List.Transform(Months, each Load("data/" & kind & "/" & _ & ".csv"))),
+				    Raw = LoadAll("reviews"),
+				    Scores = Table.RemoveColumns(LoadAll("scores"), {"review_date"}),
+				    Keyed = Table.AddColumn(Raw, "review_key", each (if [platform] = "App Store" then "A-" else "G-") & [review_id], type text),
+				    Joined = Table.NestedJoin(Keyed, {"review_key"}, Scores, {"review_key"}, "s", JoinKind.LeftOuter),
+				    Expanded = Table.ExpandTableColumn(Joined, "s", {"sentiment", "sentiment_label", "words", "long_time", "member", "leaving", "theme_count", "segment", "quote_ok"}),
+				    Blanks = Table.ReplaceValue(Expanded, "", null, Replacer.ReplaceValue, Table.ColumnNames(Expanded)),
+				    ToBool = (v) => if v = null then null else Text.Lower(v) = "true",
+				    Logic = Table.TransformColumns(Blanks, {{"replied", ToBool, type logical}, {"long_time", ToBool, type logical}, {"member", ToBool, type logical}, {"leaving", ToBool, type logical}, {"quote_ok", ToBool, type logical}}),
+				    Typed = Table.TransformColumnTypes(Logic, {{"review_date", type datetime}, {"reply_date", type datetime}, {"collected_at", type datetime}, {"rating", Int64.Type}, {"thumbs_up", Int64.Type}, {"sentiment", type number}, {"words", Int64.Type}, {"theme_count", Int64.Type}}, "en-US"),
+				    AddDate = Table.AddColumn(Typed, "Date", each DateTime.Date([review_date]), type date),
+				    AddStars = Table.AddColumn(AddDate, "Stars", each Text.From([rating]) & (if [rating] = 1 then " star" else " stars"), type text),
+				    AddReply = Table.AddColumn(AddStars, "Reply Hours", each if [reply_date] = null then null else Duration.TotalHours([reply_date] - [review_date]), type number),
+				    Renamed = Table.RenameColumns(AddReply, {{"review_key", "Review Key"}, {"platform", "Platform"}, {"brand", "Brand"}, {"review_date", "Review Date"}, {"rating", "Rating"}, {"app_version", "App Version"}, {"title", "Title"}, {"text", "Review"}, {"thumbs_up", "Thumbs Up"}, {"replied", "Replied"}, {"collected_at", "Collected At"}, {"sentiment", "Sentiment"}, {"sentiment_label", "Sentiment Label"}, {"words", "Words"}, {"long_time", "Long-time Customer"}, {"member", "Member"}, {"leaving", "Says Leaving"}, {"theme_count", "Theme Count"}, {"segment", "Segment"}, {"quote_ok", "Quotable"}}),
+				    Kept = Table.SelectColumns(Renamed, {"Review Key", "Platform", "Brand", "Review Date", "Date", "Rating", "Stars", "App Version", "Title", "Review", "Thumbs Up", "Replied", "Reply Hours", "Collected At", "Sentiment", "Sentiment Label", "Words", "Long-time Customer", "Member", "Says Leaving", "Theme Count", "Segment", "Quotable"})
+				in
+				    Kept
+
+	annotation PBI_ResultType = Table
+

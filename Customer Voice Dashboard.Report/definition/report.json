@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY22SU11",
+      "reportVersionAtImport": {
+        "visual": "1.8.78",
+        "report": "2.0.78",
+        "page": "1.3.78"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "CustomerVoiceTheme.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.91",
+        "report": "2.0.91",
+        "page": "1.3.91"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY22SU11",
+          "path": "BaseThemes/CY22SU11.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "CustomerVoiceTheme.json",
+          "path": "CustomerVoiceTheme.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "cv_guide.png",
+          "path": "cv_guide.png",
+          "type": "Image"
+        },
+        {
+          "name": "cv_insights.png",
+          "path": "cv_insights.png",
+          "type": "Image"
+        },
+        {
+          "name": "cv_overview.png",
+          "path": "cv_overview.png",
+          "type": "Image"
+        },
+        {
+          "name": "cv_reviews.png",
+          "path": "cv_reviews.png",
+          "type": "Image"
+        },
+        {
+          "name": "cv_segments.png",
+          "path": "cv_segments.png",
+          "type": "Image"
+        },
+        {
+          "name": "cv_themes.png",
+          "path": "cv_themes.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 2
+}

@@ -1,0 +1,41 @@
+table Brands
+	lineageTag: cd583b81-6cfd-5bea-953c-23f359bbe23c
+
+	column Brand
+		dataType: string
+		lineageTag: 3ed6981c-9691-5a49-b239-b6888f669882
+		summarizeBy: none
+		sourceColumn: Brand
+		sortByColumn: 'Brand Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Brand Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6c67c0c4-7c74-5682-8d53-cadb0b8b2b3a
+		summarizeBy: none
+		sourceColumn: Brand Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Brand Colour'
+		dataType: string
+		isHidden
+		lineageTag: c8103c12-cf7c-5e39-b969-8de825505d53
+		summarizeBy: none
+		sourceColumn: Brand Colour
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Brands = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Brand = text, #"Brand Order" = Int64.Type, #"Brand Colour" = text], {{"DoorDash", 1, "#C8102E"}, {"Uber Eats", 2, "#1B998B"}, {"Grubhub", 3, "#F49D37"}, {"Instacart", 4, "#3F88C5"}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

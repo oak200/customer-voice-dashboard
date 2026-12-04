@@ -1,0 +1,21 @@
+table Platforms
+	lineageTag: 2e3be377-251e-5c4d-8f6a-1f3e492b7ec6
+
+	column Platform
+		dataType: string
+		lineageTag: 38b3fbad-b3a7-5b0e-8cfa-9dc48bd91ddd
+		summarizeBy: none
+		sourceColumn: Platform
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Platforms = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Platform = text], {{"App Store"}, {"Google Play"}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

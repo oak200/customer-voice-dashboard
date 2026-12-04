@@ -1,0 +1,73 @@
+table Calendar
+	lineageTag: 94f84e34-aab2-5414-88a6-893c00ec8226
+
+	column Date
+		dataType: dateTime
+		formatString: d mmm yyyy
+		lineageTag: 52f0eaab-2560-5ddc-97d4-2348e2936965
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Week Start'
+		dataType: dateTime
+		formatString: d mmm
+		lineageTag: b93552c9-0c5d-571b-9ef4-1f87aeeeea6f
+		summarizeBy: none
+		sourceColumn: Week Start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 406be165-cb89-55ab-96e8-8cf008e1ef85
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Month Label'
+		dataType: string
+		lineageTag: ba357360-fb04-54d9-aaa6-355e4dd1c2fa
+		summarizeBy: none
+		sourceColumn: Month Label
+		sortByColumn: 'Month Sort'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Sort'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 33744c26-d2c2-543d-abb8-77d342962b41
+		summarizeBy: none
+		sourceColumn: Month Sort
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    Start = #date(2026, 9, 1),
+				    Finish = Date.From(DateTimeZone.FixedUtcNow()),
+				    Dates = List.Dates(Start, Duration.Days(Finish - Start) + 1, #duration(1, 0, 0, 0)),
+				    Base = Table.FromList(Dates, Splitter.SplitByNothing(), {"Date"}),
+				    Typed = Table.TransformColumnTypes(Base, {{"Date", type date}}),
+				    AddWeek = Table.AddColumn(Typed, "Week Start", each Date.StartOfWeek([Date], Day.Monday), type date),
+				    AddMonth = Table.AddColumn(AddWeek, "Month", each Date.StartOfMonth([Date]), type date),
+				    AddLabel = Table.AddColumn(AddMonth, "Month Label", each Date.ToText([Date], "MMM yyyy", "en-US"), type text),
+				    AddSort = Table.AddColumn(AddLabel, "Month Sort", each Date.Year([Date]) * 100 + Date.Month([Date]), Int64.Type)
+				in
+				    AddSort
+
+	annotation PBI_ResultType = Table
+

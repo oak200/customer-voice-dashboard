@@ -1,0 +1,26 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["BaseUrl", "Reviews", "Review Themes", "Apps", "Brands", "Platforms", "Themes", "Segments", "Calendar", "KPI"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Reviews
+ref table 'Review Themes'
+ref table Apps
+ref table Brands
+ref table Platforms
+ref table Themes
+ref table Segments
+ref table Calendar
+ref table KPI
+
+ref cultureInfo en-US
+

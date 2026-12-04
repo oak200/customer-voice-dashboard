@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Customer Voice Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e8e9b208-3633-57c3-b01e-f221fb269e14"
+  }
+}

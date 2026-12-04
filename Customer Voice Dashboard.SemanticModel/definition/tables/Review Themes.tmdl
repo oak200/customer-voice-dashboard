@@ -1,0 +1,36 @@
+table 'Review Themes'
+	lineageTag: 38eff586-03c7-555f-ab56-fed7c1b1f311
+
+	column 'Review Key'
+		dataType: string
+		lineageTag: ed75924c-b05d-588a-88c6-e9f1e72bf618
+		summarizeBy: none
+		sourceColumn: Review Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column Theme
+		dataType: string
+		lineageTag: 6a722413-59d5-59e8-bf04-7eaa2b677deb
+		summarizeBy: none
+		sourceColumn: Theme
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Review Themes' = m
+		mode: import
+		source =
+				let
+				    Opts = [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv],
+				    Load = (path as text) as table =>
+				        Table.PromoteHeaders(Csv.Document(Web.Contents(BaseUrl, [RelativePath = path]), Opts), [PromoteAllScalars = true]),
+				    Months = Load("data/manifest.csv")[month],
+				    LoadAll = (kind as text) as table => Table.Combine(List.Transform(Months, each Load("data/" & kind & "/" & _ & ".csv"))),
+				    Raw = LoadAll("themes"),
+				    Kept = Table.SelectColumns(Raw, {"review_key", "theme"}),
+				    Renamed = Table.RenameColumns(Kept, {{"review_key", "Review Key"}, {"theme", "Theme"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table
+

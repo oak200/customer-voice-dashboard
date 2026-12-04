@@ -1,0 +1,32 @@
+table Themes
+	lineageTag: 2190a598-7236-56a6-932a-2fc955e4bce5
+
+	column Theme
+		dataType: string
+		lineageTag: 37024735-16a8-5d1a-b6c5-d928a9122480
+		summarizeBy: none
+		sourceColumn: Theme
+		sortByColumn: 'Theme Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Theme Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d58971f3-faec-5aea-aced-5b0ce5d95492
+		summarizeBy: none
+		sourceColumn: Theme Order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Themes = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Theme = text, #"Theme Order" = Int64.Type], {{"Late or slow delivery", 1}, {"Wrong or missing items", 2}, {"Refunds and charges", 3}, {"Fees and prices", 4}, {"Drivers and couriers", 5}, {"Customer support", 6}, {"App bugs and glitches", 7}, {"Account and payment", 8}, {"Membership and promos", 9}, {"Food quality", 10}, {"Grocery substitutions", 11}, {"Easy and convenient", 12}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,33 @@
+relationship 76a53852-fe3d-5de1-98db-ef92ba0eda7b
+	fromColumn: Reviews.Date
+	toColumn: Calendar.Date
+
+relationship d30d5288-7aea-54c0-921a-42168cf8902b
+	fromColumn: Reviews.Brand
+	toColumn: Brands.Brand
+
+relationship f2646152-8b80-5ce0-970e-77513ad52767
+	fromColumn: Reviews.Platform
+	toColumn: Platforms.Platform
+
+relationship 1a7e8549-7460-5862-b3e6-623346e1aff9
+	fromColumn: Reviews.Segment
+	toColumn: Segments.Segment
+
+relationship ceb94e8d-2cae-5421-9f3b-2ebcb3cd076f
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'Review Themes'.'Review Key'
+	toColumn: Reviews.'Review Key'
+
+relationship df68646d-9145-5ecb-a826-30f9b122e6a4
+	fromColumn: 'Review Themes'.Theme
+	toColumn: Themes.Theme
+
+relationship e4fde2c8-ab80-5f08-8628-9782eeb315a2
+	fromColumn: Apps.Brand
+	toColumn: Brands.Brand
+
+relationship 06bc1007-97a1-5607-9b87-bb80eebbf728
+	fromColumn: Apps.Platform
+	toColumn: Platforms.Platform
+

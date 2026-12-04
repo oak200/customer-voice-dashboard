@@ -1,0 +1,58 @@
+{
+  "name": "Customer voice",
+  "dataColors": [
+    "#14213D",
+    "#E4572E",
+    "#B5C0D0",
+    "#1B998B",
+    "#F49D37",
+    "#3F88C5",
+    "#6A4C93",
+    "#8C93A3"
+  ],
+  "background": "#F2F4F7",
+  "foreground": "#1B1F2A",
+  "tableAccent": "#14213D",
+  "good": "#2E8B57",
+  "neutral": "#687186",
+  "bad": "#C0392B",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B1F2A"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B1F2A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1B1F2A"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#687186"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    }
+  }
+}

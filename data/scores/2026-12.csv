@@ -1476,7 +1476,6 @@ G-6a640ac2-8c77-4b1f-9270-0b1edf7acd4a,2026-12-04 08:11:58,0.093,Positive,32,Fal
 A-14869861917,2026-12-04 08:14:55,-0.026,Neutral,19,False,False,False,2,Priced out,False
 G-eda7de0f-d2f5-407b-959a-d4a05f668fc2,2026-12-04 08:20:17,0.0,Neutral,7,False,False,False,0,Other complaints,False
 A-14869891207,2026-12-04 08:26:47,0.796,Positive,4,False,False,False,1,Happy customers,False
-G-f680e868-cf98-4b10-9037-3adac5f8aabc,2026-12-04 08:28:00,-0.137,Negative,70,False,False,False,5,Chasing a refund,True
 G-36f978e6-d05a-4dc8-a15d-7af69ccf4db3,2026-12-04 08:32:18,-0.656,Negative,76,False,False,False,4,Chasing a refund,False
 G-d8309028-843c-485e-a7fa-74e099cae689,2026-12-04 08:36:03,0.563,Positive,32,False,False,False,1,Mixed feelings,True
 G-f9806771-c7e2-4b04-8414-164ef7567840,2026-12-04 08:42:13,0.0,Neutral,1,False,False,False,1,Priced out,False
@@ -1956,7 +1955,6 @@ G-e2b0f5e6-1a22-410a-804f-a35445a8e192,2026-12-05 02:26:59,0.0,Neutral,9,False,F
 A-14873241868,2026-12-05 02:30:44,0.9,Positive,33,False,False,False,0,Happy customers,True
 G-752200e2-4610-4b8f-aec9-bf2611720681,2026-12-05 02:33:00,0.0,Neutral,1,False,False,False,1,Priced out,False
 A-14873250736,2026-12-05 02:34:04,-0.296,Negative,5,False,False,False,0,Other complaints,False
-G-57831414-fd11-4272-b1a1-f086ce4cdf18,2026-12-05 02:35:23,-0.162,Negative,10,False,False,False,0,Other complaints,False
 G-e7da7e74-4154-4e48-b631-04a51c55e986,2026-12-05 02:35:35,0.426,Positive,46,False,False,True,1,Priced out,True
 G-424469f4-7e7a-4d42-b654-0f7dd50a0d0e,2026-12-05 02:35:37,-0.55,Negative,97,False,False,False,3,Chasing a refund,False
 A-14873255282,2026-12-05 02:35:47,0.0,Neutral,14,False,False,False,0,Happy customers,False
@@ -3165,64 +3163,525 @@ A-14882123660,2026-12-07 05:24:13,0.307,Positive,64,False,True,False,3,Happy cus
 G-266446fd-b450-41b6-9007-2a84d501053e,2026-12-07 05:27:30,0.772,Positive,8,False,False,False,2,Happy customers,False
 G-c374ef7b-0afc-4b57-accf-307e3b1cf199,2026-12-07 05:35:31,0.0,Neutral,3,False,False,False,0,Other complaints,False
 G-a5c3d8e7-3c22-4091-8750-18a012e19908,2026-12-07 05:35:32,-0.103,Negative,44,False,False,False,2,Let down by the delivery,True
+A-14882153499,2026-12-07 05:37:57,-0.911,Negative,92,True,True,True,2,Members who feel short-changed,False
 G-a9f2ab75-65cc-4daf-93c0-2726cb142429,2026-12-07 05:39:58,-0.226,Negative,31,False,False,False,3,Chasing a refund,True
+A-14882160291,2026-12-07 05:41:05,-0.893,Negative,31,False,False,False,3,Let down by the delivery,True
+A-14882182008,2026-12-07 05:51:08,-0.296,Negative,16,False,False,False,1,Happy customers,True
+A-14882183748,2026-12-07 05:51:56,-0.296,Negative,11,False,False,False,1,Happy customers,False
 G-a3dd2929-d6e4-43ab-a62a-963c3cb2f1fb,2026-12-07 05:55:34,-0.103,Negative,35,False,False,True,3,Let down by the delivery,True
 G-163bdaff-faaf-4619-9e71-eb77cafba164,2026-12-07 06:18:09,-0.796,Negative,52,False,False,False,2,Fighting the app,True
+A-14882298839,2026-12-07 06:44:27,-0.616,Negative,41,False,False,False,3,Chasing a refund,True
+A-14882311276,2026-12-07 06:50:03,0.103,Positive,32,False,False,False,3,Chasing a refund,True
+A-14882323949,2026-12-07 06:55:43,0.511,Positive,21,False,False,False,0,Happy customers,True
 G-78504e7c-9f6e-4b41-b623-36d172a5fa3b,2026-12-07 07:01:08,0.625,Positive,1,False,False,False,0,Happy customers,False
+A-14882361453,2026-12-07 07:12:18,-0.542,Negative,9,False,False,False,0,Other complaints,False
 G-3d3f800a-340c-44e4-8f9b-64fafffe3358,2026-12-07 07:30:08,-0.341,Negative,36,False,False,True,1,Priced out,True
 G-18021aba-ac21-4867-8625-a6483b943156,2026-12-07 07:37:05,0.421,Positive,16,False,False,False,2,Happy customers,True
+A-14882435515,2026-12-07 07:44:49,-0.84,Negative,27,False,False,False,1,Other complaints,True
+A-14882471443,2026-12-07 08:00:28,0.238,Positive,50,False,False,False,4,Chasing a refund,True
+A-14882482642,2026-12-07 08:05:19,-0.836,Negative,32,False,False,False,1,Chasing a refund,True
 G-a30438ac-4693-4a73-92c8-3704431721eb,2026-12-07 08:12:00,-0.921,Negative,1,False,False,False,0,Happy customers,False
+A-14882554040,2026-12-07 08:35:45,0.913,Positive,8,False,False,False,2,Happy customers,False
+A-14882569560,2026-12-07 08:42:10,0.226,Positive,57,False,False,False,1,Fighting the app,True
+A-14882653221,2026-12-07 09:16:30,-0.878,Negative,10,False,False,False,1,Happy customers,False
 G-7551542f-a3cc-4979-9cdf-9927df4055c6,2026-12-07 09:20:45,0.0,Neutral,11,False,False,False,2,Let down by the delivery,False
 G-af6fc4bb-a1fe-4400-ab7f-5caa0854705d,2026-12-07 09:24:26,-0.153,Negative,47,False,False,False,3,Chasing a refund,True
 G-7f87566b-0efd-4d6b-8af7-e856d36638ee,2026-12-07 09:32:33,0.44,Positive,1,False,False,False,0,Happy customers,False
 G-5bf1e12e-afda-4551-a2ba-b2a8f567af21,2026-12-07 09:48:00,0.44,Positive,6,False,False,False,0,Happy customers,False
+A-14882759894,2026-12-07 09:57:37,0.637,Positive,4,False,False,False,1,Happy customers,False
+A-14882779479,2026-12-07 10:04:47,0.897,Positive,24,False,False,False,1,Happy customers,True
 G-551b5b9e-b2f9-46a1-a6bb-03b6ab4a7d9b,2026-12-07 10:35:53,0.0,Neutral,39,False,True,True,2,Members who feel short-changed,False
 G-ffac7e34-022e-4af9-82a0-75ebea27eb96,2026-12-07 10:40:49,0.0,Neutral,4,False,False,False,1,Priced out,False
 G-a6ac014a-f68f-4f0f-82bc-b9f2ef2af34d,2026-12-07 10:42:42,0.637,Positive,2,False,False,False,1,Happy customers,False
 G-2db745f4-d3ec-479c-9fe7-ace814e730e6,2026-12-07 10:47:03,0.0,Neutral,1,False,False,False,1,Happy customers,False
+A-14882907854,2026-12-07 10:49:22,-0.052,Negative,62,False,True,False,5,Members who feel short-changed,False
 G-aa4d4c38-673a-466c-999b-a2d82d5fcc1f,2026-12-07 11:25:24,-0.422,Negative,20,False,True,False,1,Members who feel short-changed,True
 G-064b5e67-97b7-4717-afba-cd466f436e7a,2026-12-07 11:31:16,-0.851,Negative,71,False,False,True,2,Let down by the delivery,False
+A-14883060777,2026-12-07 11:37:36,0.572,Positive,2,False,False,False,0,Happy customers,False
 G-c1ff3ea6-abca-478b-8b43-9782aa2dafca,2026-12-07 11:47:56,0.625,Positive,6,False,False,False,1,Happy customers,False
 G-d6b803c2-5587-44bb-ba26-a04687e5f5b7,2026-12-07 11:52:39,0.625,Positive,1,False,False,False,0,Happy customers,False
+A-14883126211,2026-12-07 11:57:07,0.681,Positive,11,False,False,False,1,Happy customers,False
+A-14883140194,2026-12-07 12:01:11,0.802,Positive,77,True,True,True,3,Members who feel short-changed,False
 G-a7807b11-81f1-4bef-ad3b-52683b3756b9,2026-12-07 12:02:24,0.402,Positive,6,False,False,False,0,Mixed feelings,False
+A-14883230315,2026-12-07 12:26:56,-0.401,Negative,30,False,False,False,2,Priced out,True
 G-a8ce0396-fb5f-4d38-94f9-b470114c7d83,2026-12-07 12:28:29,0.599,Positive,17,False,False,False,1,Fighting the app,True
 G-faa2fd42-6565-4d2d-a62c-765890a1117c,2026-12-07 12:33:57,0.0,Neutral,4,False,False,False,1,Happy customers,False
+A-14883263639,2026-12-07 12:36:19,0.0,Neutral,67,False,False,False,1,Let down by the delivery,False
 G-42f481db-a43f-4386-9898-f69dcbe2ad01,2026-12-07 12:46:00,-0.525,Negative,59,False,False,False,2,Chasing a refund,True
 G-1b639d22-a788-4ec1-a0dc-5f5de6b7c411,2026-12-07 12:48:49,0.273,Positive,7,False,False,False,0,Mixed feelings,False
+A-14883315470,2026-12-07 12:50:57,0.052,Positive,30,False,False,False,1,Priced out,True
 G-56b5110b-b25a-468d-b03f-1c3f87187489,2026-12-07 13:03:09,0.429,Positive,14,False,False,False,0,Happy customers,True
+A-14883362558,2026-12-07 13:04:02,-0.868,Negative,116,False,False,False,7,Chasing a refund,False
 G-74e8f07e-22b3-493c-808a-0657b3eb4289,2026-12-07 13:19:44,0.44,Positive,5,False,False,False,1,Happy customers,False
+A-14883421764,2026-12-07 13:20:24,0.254,Positive,22,False,False,False,0,Other complaints,True
 G-ef3ef1e6-a03d-4017-96a5-e3d22e9b56b5,2026-12-07 13:24:23,-0.494,Negative,23,False,False,False,3,Chasing a refund,True
 G-5cf22c40-2549-4861-8351-8707189e1d51,2026-12-07 13:39:24,0.867,Positive,52,False,True,False,1,Priced out,True
+A-14883505115,2026-12-07 13:43:37,0.0,Neutral,18,False,False,False,1,Other complaints,False
 G-08f91a52-7bc1-4e86-b083-45e8cc36ae81,2026-12-07 13:45:00,0.755,Positive,23,False,False,False,0,Other complaints,True
+A-14883519546,2026-12-07 13:47:39,-0.649,Negative,85,False,False,False,1,Let down by the delivery,False
+A-14883538718,2026-12-07 13:53:05,0.829,Positive,69,False,False,False,3,Priced out,True
+A-14883557002,2026-12-07 13:58:12,-0.705,Negative,72,False,False,False,6,Chasing a refund,False
+A-14883634425,2026-12-07 14:19:43,-0.789,Negative,217,False,False,False,5,Chasing a refund,False
 G-2929ab4c-2627-4c17-adde-ad9104fba8ef,2026-12-07 14:25:31,0.473,Positive,5,False,False,False,0,Happy customers,False
+A-14883667086,2026-12-07 14:28:47,0.778,Positive,5,False,False,False,1,Happy customers,False
 G-dda875c4-b381-4e5c-82f8-a363f4c928a9,2026-12-07 14:31:36,0.44,Positive,2,False,False,False,0,Happy customers,False
+A-14883734857,2026-12-07 14:47:52,-0.807,Negative,30,False,False,False,3,Chasing a refund,True
+A-14883738934,2026-12-07 14:49:01,0.474,Positive,53,False,False,False,2,Priced out,True
 G-fea4f448-e2c0-4b67-804e-8eb803792477,2026-12-07 14:50:39,-0.47,Negative,28,False,False,False,3,Let down by the delivery,True
+A-14883748312,2026-12-07 14:51:43,-0.06,Negative,6,False,False,False,0,Happy customers,False
+A-14883766952,2026-12-07 14:56:55,0.735,Positive,5,False,False,False,0,Happy customers,False
+A-14883783088,2026-12-07 15:01:26,-0.272,Negative,62,False,False,False,0,Other complaints,True
 G-68bcbef2-bf8c-4d93-a428-b259e15796a0,2026-12-07 15:03:06,0.586,Positive,2,False,False,False,0,Happy customers,False
 G-d562cf38-f115-4356-9b34-2c2929cff86d,2026-12-07 15:04:06,0.67,Positive,17,False,False,False,0,Happy customers,True
 G-fb309f1d-5f2b-42e5-bedb-139738cd5618,2026-12-07 15:05:01,0.0,Neutral,2,False,False,False,0,Happy customers,False
 G-ad3df0dc-8f9c-411a-9609-04e076d653f6,2026-12-07 15:11:59,0.0,Neutral,20,False,False,False,1,Chasing a refund,False
 G-e74f2531-17e8-45e8-9505-6bd5e28e4397,2026-12-07 15:13:01,0.572,Positive,35,False,False,False,0,Happy customers,True
+A-14883827421,2026-12-07 15:14:01,-0.021,Neutral,58,True,False,False,0,Other complaints,False
+A-14883832947,2026-12-07 15:15:33,-0.848,Negative,174,True,False,False,4,Let down by the delivery,False
 G-daa11032-c7c9-4c2f-a4c4-b9b51a417976,2026-12-07 15:19:01,0.898,Positive,69,False,False,False,4,Chasing a refund,True
 G-c16fc23d-4ebc-4106-b279-b21a764c9e78,2026-12-07 15:19:07,0.79,Positive,4,False,False,False,0,Happy customers,False
 G-d092baa6-11f6-4ac3-9ebf-79832fe706f2,2026-12-07 15:25:53,-0.827,Negative,45,False,True,True,2,Members who feel short-changed,True
+A-14883881386,2026-12-07 15:29:24,0.625,Positive,3,False,False,False,0,Happy customers,False
 G-7cec0d8b-92da-44e7-8543-f6b868f346df,2026-12-07 15:37:19,-0.542,Negative,15,False,False,False,2,Fighting the app,True
+A-14883910380,2026-12-07 15:37:41,-0.802,Negative,53,True,False,False,3,Chasing a refund,True
+A-14883912839,2026-12-07 15:38:24,-0.617,Negative,180,False,True,False,3,Members who feel short-changed,False
 G-dc1ee289-2ba6-4379-a5dc-cee9029a9999,2026-12-07 15:38:45,0.637,Positive,2,False,False,False,1,Happy customers,False
+A-14883924634,2026-12-07 15:41:52,0.699,Positive,7,False,False,False,1,Happy customers,False
+A-14883931089,2026-12-07 15:43:45,0.0,Neutral,12,False,False,False,0,Happy customers,False
 G-4ff4b984-ae02-4209-9d86-61401c8cd619,2026-12-07 15:45:03,0.0,Neutral,11,False,False,False,1,Mixed feelings,False
+A-14883937844,2026-12-07 15:45:40,-0.494,Negative,59,False,False,False,0,Mixed feelings,True
+A-14883940006,2026-12-07 15:46:16,0.535,Positive,44,False,True,False,1,Members who feel short-changed,True
 G-780e19d4-9358-4abd-bfec-855ef0c7481e,2026-12-07 15:49:23,0.625,Positive,2,False,False,False,1,Happy customers,False
+A-14883973351,2026-12-07 15:55:56,0.692,Positive,49,False,False,False,2,Happy customers,True
 G-ce6779e0-f7a7-4c7d-89ed-db85bf3fec0a,2026-12-07 15:56:18,0.128,Positive,31,False,True,False,2,Members who feel short-changed,True
+A-14883989134,2026-12-07 16:00:32,-0.758,Negative,15,False,False,False,1,Priced out,True
 G-4198e114-75ad-4929-8517-032232080839,2026-12-07 16:02:02,0.44,Positive,2,False,False,False,0,Happy customers,False
 G-d8e5b13c-5498-401a-b7fe-2a6ef326819b,2026-12-07 16:08:58,0.494,Positive,3,False,False,False,1,Happy customers,False
+A-14884073461,2026-12-07 16:25:22,-0.525,Negative,65,False,True,False,2,Members who feel short-changed,True
+A-14884085094,2026-12-07 16:28:54,-0.2,Negative,63,False,False,False,2,Priced out,False
 G-7aed7baa-ff26-4136-8f37-54c41116c8f1,2026-12-07 16:34:08,-0.703,Negative,49,False,False,True,3,Let down by the delivery,True
 G-482b0ba8-68a2-4e68-b80d-26e44d58be27,2026-12-07 16:34:58,-0.625,Negative,17,False,False,False,2,Chasing a refund,True
 G-71bf5046-9967-4dd6-b0a5-2c287f64cbcf,2026-12-07 16:35:02,0.361,Positive,3,False,False,False,0,Happy customers,False
+A-14884122934,2026-12-07 16:40:24,0.316,Positive,240,False,False,False,5,Priced out,False
+A-14884146008,2026-12-07 16:47:29,-0.807,Negative,9,False,True,True,1,Members who feel short-changed,False
+A-14884158632,2026-12-07 16:51:24,-0.943,Negative,12,False,False,False,0,Other complaints,True
+A-14884166816,2026-12-07 16:53:54,0.396,Positive,17,False,False,False,1,Happy customers,True
+A-14884192224,2026-12-07 17:01:41,-0.34,Negative,22,False,False,False,1,Happy customers,True
 G-abec8db1-356a-4356-9638-1fd8d5c9d972,2026-12-07 17:04:31,-0.153,Negative,52,False,False,True,2,Priced out,True
 G-b7db78b0-41b2-4984-972c-0674079c000f,2026-12-07 17:07:51,0.103,Positive,11,False,False,False,0,Other complaints,False
+A-14884213117,2026-12-07 17:08:06,0.557,Positive,45,False,False,True,3,Chasing a refund,True
+A-14884216056,2026-12-07 17:09:00,0.972,Positive,46,False,False,False,1,Happy customers,False
+A-14884223277,2026-12-07 17:11:16,-0.353,Negative,20,False,False,False,3,Let down by the delivery,False
+A-14884232240,2026-12-07 17:14:08,-0.778,Negative,41,False,False,False,1,Other complaints,True
+A-14884236178,2026-12-07 17:15:23,-0.361,Negative,15,False,False,False,2,Let down by the delivery,True
 G-27a53e86-8bed-4c05-b54b-37400592471b,2026-12-07 17:25:29,-0.751,Negative,18,False,False,False,1,Let down by the delivery,True
+A-14884269654,2026-12-07 17:25:54,-0.717,Negative,144,False,False,False,7,Chasing a refund,False
+A-14884272999,2026-12-07 17:26:57,0.399,Positive,8,False,False,False,0,Happy customers,False
 G-9bf5b57a-49bb-497f-9be0-5bdb06824519,2026-12-07 17:28:53,0.44,Positive,7,False,False,False,1,Happy customers,False
+A-14884298672,2026-12-07 17:35:04,-0.901,Negative,68,False,False,False,4,Let down by the delivery,True
 G-19c7b1e1-8011-45e2-8485-a7bc48c5c790,2026-12-07 17:35:34,-0.307,Negative,15,False,False,False,1,Priced out,True
 G-c590c908-fbde-4f15-9b66-e4442641cc15,2026-12-07 17:36:32,-0.568,Negative,85,True,False,False,2,Priced out,False
+A-14884309688,2026-12-07 17:38:34,0.0,Neutral,9,False,False,False,0,Happy customers,False
 G-484b3915-b717-42ab-8685-712e95dcd511,2026-12-07 17:42:28,0.788,Positive,11,False,False,False,1,Happy customers,False
+A-14884324873,2026-12-07 17:43:23,-0.868,Negative,51,False,False,False,2,Happy customers,False
 G-ce3380cf-5094-4100-b910-ac900e0096f3,2026-12-07 17:43:40,-0.202,Negative,12,False,False,False,2,Priced out,True
+A-14884330733,2026-12-07 17:45:16,-0.017,Neutral,42,False,False,False,3,Chasing a refund,False
+A-14884331783,2026-12-07 17:45:36,0.361,Positive,15,False,False,False,0,Other complaints,True
 G-8f30eaa2-4143-4f2b-8ecc-991c02b5fdaa,2026-12-07 17:51:55,0.0,Neutral,2,False,False,False,1,Priced out,False
 G-863c4717-bf56-4dd8-836f-53452c41c041,2026-12-07 18:00:53,-0.735,Negative,20,False,False,False,1,Fighting the app,True
+A-14884392553,2026-12-07 18:05:20,0.43,Positive,64,False,False,False,1,Let down by the delivery,True
 G-592c8ad5-e816-4ae9-9991-176b3cea9c87,2026-12-07 18:07:42,0.0,Neutral,10,False,False,False,1,Happy customers,False
+A-14884400208,2026-12-07 18:07:51,0.709,Positive,15,False,False,False,0,Happy customers,True
+A-14884430855,2026-12-07 18:17:54,0.612,Positive,4,False,False,False,0,Happy customers,False
+G-742fb397-4dd6-4683-9fd7-f7779f329637,2026-12-07 18:18:30,0.494,Positive,42,False,False,False,1,Mixed feelings,True
+G-0428d200-3be7-437e-a955-312817d1504e,2026-12-07 18:21:13,-0.772,Negative,66,False,True,True,4,Members who feel short-changed,True
+G-921dcf61-90e1-4112-af05-c7660a18f8ef,2026-12-07 18:26:31,-0.765,Negative,10,False,False,False,1,Chasing a refund,False
+A-14884485853,2026-12-07 18:36:11,0.325,Positive,42,False,False,False,1,Mixed feelings,True
+A-14884489651,2026-12-07 18:37:28,0.771,Positive,20,False,False,False,1,Happy customers,True
+A-14884504646,2026-12-07 18:42:32,-0.052,Negative,26,False,False,False,2,Mixed feelings,True
+A-14884515872,2026-12-07 18:46:12,0.0,Neutral,7,False,False,False,1,Let down by the delivery,False
+G-dc8b5c85-f1f7-45a2-8e02-1ea7ce4e053a,2026-12-07 18:48:19,0.402,Positive,37,False,False,False,3,Let down by the delivery,False
+A-14884523283,2026-12-07 18:48:45,0.856,Positive,8,False,False,False,0,Happy customers,False
+G-bff717fd-3eb9-4f37-a2b3-1bf271469738,2026-12-07 18:48:52,0.586,Positive,4,False,False,False,0,Happy customers,False
+A-14884526362,2026-12-07 18:49:47,0.901,Positive,19,False,False,False,0,Happy customers,True
+G-d2a31333-2ef0-466d-a3b6-5dcb04e6d920,2026-12-07 18:54:06,-0.178,Negative,24,False,False,False,3,Chasing a refund,True
+G-0745730b-526f-47e4-9245-3aeb1745a65e,2026-12-07 18:57:40,0.493,Positive,6,False,False,False,1,Happy customers,False
+G-7e1522f5-a8ce-4d94-8f37-5fc49141c19a,2026-12-07 18:59:22,0.296,Positive,17,False,False,False,0,Other complaints,True
+G-00489337-b3c0-460b-b57f-f331812f8a18,2026-12-07 19:01:35,-0.361,Negative,2,False,False,False,0,Other complaints,False
+A-14884568974,2026-12-07 19:04:07,-0.065,Negative,27,False,False,False,2,Fighting the app,True
+A-14884583566,2026-12-07 19:09:08,0.0,Neutral,6,False,False,False,1,Priced out,False
+G-52218b71-a25d-4b38-9ad4-0b5ece9c641e,2026-12-07 19:12:09,0.68,Positive,16,False,False,False,0,Other complaints,True
+G-3319624e-0dc3-46c9-8018-599aa6d5450b,2026-12-07 19:14:00,0.637,Positive,4,False,False,False,1,Happy customers,False
+A-14884602306,2026-12-07 19:15:30,0.044,Neutral,24,False,False,False,0,Other complaints,False
+A-14884620435,2026-12-07 19:21:44,-0.916,Negative,34,False,True,False,1,Members who feel short-changed,True
+A-14884634811,2026-12-07 19:26:41,-0.646,Negative,95,False,False,False,4,Chasing a refund,False
+A-14884648701,2026-12-07 19:31:30,0.44,Positive,5,False,False,False,0,Happy customers,False
+A-14884650657,2026-12-07 19:32:11,0.856,Positive,22,False,False,False,1,Happy customers,True
+G-4fd42cd6-4b27-472e-a2b1-3107bc0a1862,2026-12-07 19:34:18,0.0,Neutral,9,False,False,False,3,Let down by the delivery,False
+A-14884659480,2026-12-07 19:35:13,-0.7,Negative,42,False,False,True,4,Let down by the delivery,True
+A-14884667309,2026-12-07 19:37:57,0.0,Neutral,10,False,False,False,2,Let down by the delivery,False
+G-b7968cb5-a3c9-4143-b7fa-07c12acd628c,2026-12-07 19:40:41,0.077,Positive,11,False,False,False,1,Fighting the app,False
+A-14884683381,2026-12-07 19:43:32,0.749,Positive,5,False,False,False,1,Happy customers,False
+A-14884684262,2026-12-07 19:43:51,-0.273,Negative,16,False,False,False,1,Happy customers,True
+A-14884686840,2026-12-07 19:44:46,-0.34,Negative,6,False,False,False,1,Other complaints,False
+A-14884686958,2026-12-07 19:44:48,0.0,Neutral,27,False,False,False,2,Let down by the delivery,False
+A-14884690802,2026-12-07 19:46:09,-0.807,Negative,12,False,False,False,2,Chasing a refund,True
+G-26ade378-d9f5-4380-a151-756141e7c959,2026-12-07 19:47:17,-0.542,Negative,8,False,False,False,1,Mixed feelings,False
+A-14884697521,2026-12-07 19:48:30,-0.813,Negative,15,False,False,False,0,Other complaints,False
+A-14884699488,2026-12-07 19:49:10,0.572,Positive,13,False,False,False,0,Happy customers,True
+G-116398d9-8dcf-42ba-9297-9733c0655564,2026-12-07 19:51:16,0.103,Positive,93,False,False,False,1,Fighting the app,False
+A-14884708322,2026-12-07 19:52:13,0.775,Positive,33,False,False,False,0,Happy customers,True
+G-c6f3ee9c-f7c3-490d-bd30-f5365149b3b6,2026-12-07 19:56:20,0.44,Positive,1,False,False,False,1,Happy customers,False
+A-14884724135,2026-12-07 19:57:46,0.361,Positive,19,False,False,False,1,Let down by the delivery,False
+A-14884728956,2026-12-07 19:59:28,0.542,Positive,21,False,False,False,1,Fighting the app,True
+G-271370b0-adff-4616-a725-57473633e12f,2026-12-07 20:04:59,-0.477,Negative,13,False,False,False,1,Chasing a refund,True
+G-14cff8d0-f962-42b6-946f-104d36805044,2026-12-07 20:12:54,-0.929,Negative,88,False,False,False,3,Let down by the delivery,False
+G-e33fb818-e8f0-40be-8660-94593c9cd801,2026-12-07 20:12:58,-0.202,Negative,15,False,False,False,2,Chasing a refund,True
+G-f55bf359-ff41-40b0-8de9-9df03e32e6f3,2026-12-07 20:14:41,0.67,Positive,5,False,False,False,0,Happy customers,False
+A-14884776542,2026-12-07 20:16:23,-0.527,Negative,49,False,False,False,2,Mixed feelings,False
+A-14884789283,2026-12-07 20:20:52,-0.885,Negative,113,True,False,False,4,Chasing a refund,False
+A-14884793587,2026-12-07 20:22:25,0.895,Positive,7,False,False,False,1,Happy customers,False
+A-14884797734,2026-12-07 20:23:55,0.84,Positive,8,False,False,False,0,Happy customers,False
+G-f4bec6f6-9b3c-46d6-b127-64049488f731,2026-12-07 20:26:21,-0.238,Negative,27,False,False,False,1,Happy customers,True
+A-14884814656,2026-12-07 20:30:00,-0.971,Negative,76,False,False,False,3,Let down by the delivery,False
+G-b9582127-75d6-4b13-be3f-7c6c890b1aa7,2026-12-07 20:33:20,0.417,Positive,3,False,False,False,0,Happy customers,False
+G-e1ad60f5-99f7-4e87-994a-ca4548b55d3e,2026-12-07 20:34:06,0.637,Positive,4,False,False,False,1,Happy customers,False
+A-14884832994,2026-12-07 20:36:35,-0.71,Negative,7,False,False,False,1,Other complaints,False
+G-054ad4f3-5eeb-4016-be55-be97d3729da8,2026-12-07 20:38:12,0.637,Positive,3,False,False,False,1,Happy customers,False
+G-df1853b6-603a-4a64-bedc-21a02d69447e,2026-12-07 20:42:09,-0.477,Negative,4,False,False,False,0,Other complaints,False
+A-14884858103,2026-12-07 20:45:46,0.902,Positive,12,False,False,False,0,Happy customers,True
+G-71adcab2-21fd-47f1-b705-cd5a2bb64ee4,2026-12-07 20:46:30,0.625,Positive,4,False,False,False,1,Happy customers,False
+A-14884860514,2026-12-07 20:46:40,-0.637,Negative,34,False,True,False,1,Members who feel short-changed,False
+G-3a5a5f45-2e4b-4031-be70-054173bbcc6e,2026-12-07 20:54:28,-0.296,Negative,9,False,False,False,1,Priced out,False
+G-2ab8bd1b-04ba-43c3-94e8-aec247c04c2c,2026-12-07 20:57:53,-0.664,Negative,51,False,True,False,1,Members who feel short-changed,True
+G-18263bfb-32c9-461d-815c-043a7877ee64,2026-12-07 20:59:09,0.0,Neutral,1,False,False,False,1,Happy customers,False
+G-b68e760b-2ff0-4fb4-8e4d-f0e6cce580b3,2026-12-07 20:59:18,0.637,Positive,1,False,False,False,0,Happy customers,False
+A-14884898219,2026-12-07 21:00:30,0.691,Positive,105,False,False,False,2,Priced out,False
+A-14884909997,2026-12-07 21:04:46,0.935,Positive,38,False,False,False,1,Happy customers,True
+A-14884914327,2026-12-07 21:06:21,-0.952,Negative,81,False,False,False,1,Priced out,False
+G-8e5aaf9f-9a5b-4793-9b93-88030bb7ebbb,2026-12-07 21:06:58,0.42,Positive,3,False,False,False,0,Happy customers,False
+A-14884916090,2026-12-07 21:06:59,-0.153,Negative,25,False,False,False,0,Other complaints,True
+A-14884924167,2026-12-07 21:10:02,0.791,Positive,26,False,False,False,3,Happy customers,False
+G-f6b6ffd7-b15f-4fae-87f0-dcebe433ba8a,2026-12-07 21:10:52,0.0,Neutral,11,False,False,False,0,Other complaints,False
+G-49f32e02-5509-4b52-ad83-5a8476bf7161,2026-12-07 21:12:43,0.0,Neutral,5,False,False,False,2,Chasing a refund,False
+G-2b076c1f-747c-43e2-b0c2-5af0227cc2a7,2026-12-07 21:14:45,0.0,Neutral,2,False,False,False,0,Happy customers,False
+A-14884946621,2026-12-07 21:18:17,0.097,Positive,43,False,False,False,1,Other complaints,True
+A-14884957780,2026-12-07 21:22:21,0.417,Positive,30,False,False,False,2,Chasing a refund,True
+A-14884972373,2026-12-07 21:27:50,0.741,Positive,6,False,False,False,0,Happy customers,False
+G-717a6054-9c28-48e0-b154-111ec82cb2d8,2026-12-07 21:28:15,0.361,Positive,1,False,False,False,0,Happy customers,False
+G-798ab056-9fde-4d92-be52-686fe3d5352a,2026-12-07 21:30:21,0.0,Neutral,4,False,False,False,0,Happy customers,False
+A-14884983529,2026-12-07 21:31:56,0.0,Neutral,10,False,False,False,0,Other complaints,False
+A-14884983929,2026-12-07 21:32:06,0.699,Positive,10,False,False,False,1,Happy customers,False
+G-4782de3f-c0ad-43f1-879b-ec5e6c092d9b,2026-12-07 21:32:08,-0.361,Negative,8,False,False,False,0,Happy customers,False
+A-14884989902,2026-12-07 21:34:20,0.954,Positive,26,False,False,False,0,Happy customers,True
+A-14884998841,2026-12-07 21:37:38,0.888,Positive,34,False,False,False,1,Happy customers,True
+A-14885002523,2026-12-07 21:39:01,0.494,Positive,33,False,False,False,2,Happy customers,True
+G-ca404f26-c53e-4e0e-bcf4-f7e25e9002d9,2026-12-07 21:42:37,0.0,Neutral,1,False,False,False,0,Happy customers,False
+G-ca05be78-618d-43e9-8ce5-99d015e7db38,2026-12-07 21:43:02,-0.758,Negative,54,False,False,True,2,Chasing a refund,True
+A-14885025468,2026-12-07 21:47:32,0.0,Neutral,9,False,False,False,0,Happy customers,False
+G-b02ab65f-b237-4252-aff7-e7d8a4a1e10f,2026-12-07 21:53:30,0.237,Positive,21,False,False,False,1,Fighting the app,False
+G-f680e868-cf98-4b10-9037-3adac5f8aabc,2026-12-07 21:55:56,-0.688,Negative,101,False,False,False,4,Chasing a refund,False
+G-65cfc41f-8b3e-42ec-8c4f-99baa4196843,2026-12-07 21:57:01,-0.925,Negative,54,True,True,False,2,Members who feel short-changed,True
+G-d7a5f6fa-21bc-4c1e-842e-c17a1ac1c4a3,2026-12-07 22:05:39,-0.566,Negative,5,False,False,False,0,Happy customers,False
+G-841b08c4-d6db-40ad-8414-c016abf9e555,2026-12-07 22:09:03,0.625,Positive,2,False,False,False,1,Happy customers,False
+A-14885084657,2026-12-07 22:09:28,0.648,Positive,23,False,False,False,2,Fighting the app,True
+A-14885088430,2026-12-07 22:10:51,-0.402,Negative,47,False,False,False,2,Fighting the app,True
+G-4777c1d0-8125-43fd-b8b4-7b6faf1d05f6,2026-12-07 22:14:42,0.361,Positive,12,False,False,False,1,Happy customers,True
+G-6d0e0e9f-b265-442d-822b-6232771edf8b,2026-12-07 22:15:54,0.0,Neutral,6,False,False,False,1,Happy customers,False
+G-5be41688-7f13-4f6b-bd5f-0024ced461df,2026-12-07 22:16:29,-0.919,Negative,53,False,False,False,2,Chasing a refund,True
+G-4758c6be-5be9-4128-aa28-cef15095a046,2026-12-07 22:20:07,0.659,Positive,5,False,False,False,0,Happy customers,False
+A-14885114230,2026-12-07 22:20:27,-0.542,Negative,28,False,False,False,3,Chasing a refund,True
+A-14885118351,2026-12-07 22:22:01,-0.674,Negative,102,False,False,False,5,Chasing a refund,False
+A-14885120051,2026-12-07 22:22:39,0.637,Positive,5,False,False,False,1,Happy customers,False
+G-3edc313b-a838-4b01-a8e2-96fc72a10a4f,2026-12-07 22:25:12,0.0,Neutral,2,False,False,False,1,Priced out,False
+A-14885128320,2026-12-07 22:25:47,0.0,Neutral,25,False,False,False,0,Happy customers,False
+A-14885129332,2026-12-07 22:26:10,0.691,Positive,5,False,False,False,0,Happy customers,False
+A-14885132839,2026-12-07 22:27:27,0.888,Positive,4,False,False,False,1,Happy customers,False
+A-14885137843,2026-12-07 22:29:20,0.0,Neutral,4,False,False,False,1,Priced out,False
+G-6fee76f6-0235-40d4-b206-32a6a160fba7,2026-12-07 22:29:34,0.0,Neutral,2,False,False,False,0,Other complaints,False
+A-14885139749,2026-12-07 22:30:01,0.952,Positive,59,False,False,False,2,Happy customers,True
+A-14885140852,2026-12-07 22:30:25,0.988,Positive,12,False,False,False,1,Happy customers,True
+G-63d1ae28-269c-42a8-9289-9a9bcac6f306,2026-12-07 22:34:36,-0.103,Negative,16,False,False,False,1,Priced out,True
+A-14885151937,2026-12-07 22:34:37,-0.775,Negative,27,True,False,False,2,Chasing a refund,True
+A-14885157462,2026-12-07 22:36:48,-0.61,Negative,31,False,True,False,2,Members who feel short-changed,True
+A-14885172547,2026-12-07 22:42:29,0.726,Positive,3,False,False,False,0,Happy customers,False
+G-dda9ea3c-3be2-40d9-88ea-c6814d330626,2026-12-07 22:47:18,-0.743,Negative,21,False,False,False,2,Chasing a refund,True
+A-14885188826,2026-12-07 22:48:42,0.153,Positive,24,False,False,False,2,Let down by the delivery,True
+A-14885212267,2026-12-07 22:57:45,0.2,Positive,23,False,False,False,0,Happy customers,True
+G-04c86ed9-e67b-455c-bf44-bae18aecc81d,2026-12-07 23:01:39,0.44,Positive,3,False,False,False,1,Happy customers,False
+A-14885234405,2026-12-07 23:05:23,0.359,Positive,43,False,False,True,1,Fighting the app,True
+G-1eb82ceb-0630-4eca-8514-735487eb5abb,2026-12-07 23:06:07,0.625,Positive,9,False,False,False,0,Happy customers,False
+G-fea60d8d-07ec-4aa4-9464-aa7a642a9011,2026-12-07 23:09:48,0.7,Positive,10,False,False,False,1,Happy customers,False
+G-0dd6e54c-8c56-4aa3-a208-f1ede5b5f17d,2026-12-07 23:10:37,-0.248,Negative,32,False,False,False,1,Fighting the app,True
+A-14885249293,2026-12-07 23:10:44,0.912,Positive,8,False,False,False,0,Happy customers,False
+A-14885249909,2026-12-07 23:10:57,0.848,Positive,4,False,False,False,0,Happy customers,False
+G-9094e233-735b-4e64-9e4b-1fb0dd0867ce,2026-12-07 23:11:57,0.765,Positive,4,False,False,False,1,Happy customers,False
+A-14885254067,2026-12-07 23:12:28,0.382,Positive,10,False,False,False,1,Priced out,False
+A-14885255191,2026-12-07 23:12:53,0.637,Positive,15,False,False,False,1,Happy customers,False
+G-40bec472-8445-4ae5-a1e8-91b0f38f7159,2026-12-07 23:16:19,0.115,Positive,68,False,False,False,1,Let down by the delivery,True
+G-13c7492f-8b65-4b75-803e-589870a7cb5d,2026-12-07 23:20:38,-0.103,Negative,33,False,False,True,2,Chasing a refund,True
+G-139c5954-c2cf-433f-a646-ab37fd99df47,2026-12-07 23:25:38,0.113,Positive,41,False,False,False,3,Chasing a refund,True
+G-b0612696-8786-4ccc-a429-c502ec956b92,2026-12-07 23:30:09,0.66,Positive,12,False,False,False,0,Happy customers,True
+G-4a733549-7944-4b50-81b8-1e5ba6e24481,2026-12-07 23:35:23,-0.69,Negative,41,False,False,True,1,Let down by the delivery,True
+A-14885318228,2026-12-07 23:35:54,0.856,Positive,12,False,False,False,0,Happy customers,True
+G-414a74b9-5a1a-4751-b629-d43e18428cd2,2026-12-07 23:36:33,0.22,Positive,30,False,False,False,2,Priced out,True
+G-b4d115fc-fc01-485a-96aa-5168ab776c55,2026-12-07 23:37:18,-0.341,Negative,3,False,False,False,1,Priced out,False
+G-e7974668-a1ea-4cbf-9da6-1b038b3f2d78,2026-12-07 23:37:29,0.421,Positive,9,False,False,False,1,Priced out,False
+G-f0e0ea7f-a262-4935-8040-5d24597dc961,2026-12-07 23:44:13,0.791,Positive,16,False,False,False,0,Happy customers,True
+A-14885340734,2026-12-07 23:44:14,0.836,Positive,9,False,False,False,0,Happy customers,False
+A-14885356790,2026-12-07 23:50:09,0.904,Positive,77,False,False,False,2,Happy customers,False
+A-14885361974,2026-12-07 23:52:04,0.493,Positive,6,False,False,False,1,Happy customers,False
+G-1421318d-b014-400e-ade7-ea235e461ec7,2026-12-07 23:52:32,-0.852,Negative,89,False,False,False,3,Priced out,False
+A-14885371293,2026-12-07 23:55:33,0.786,Positive,13,False,False,False,1,Happy customers,True
+A-14885372760,2026-12-07 23:56:05,-0.296,Negative,16,False,False,False,1,Priced out,True
+G-0a17398e-9093-4a0e-8139-e6d0772b1c98,2026-12-07 23:57:02,-0.318,Negative,22,False,False,False,3,Let down by the delivery,True
+A-14885380594,2026-12-07 23:58:57,0.0,Neutral,2,False,False,False,0,Happy customers,False
+A-14885380938,2026-12-07 23:59:06,0.955,Positive,20,False,False,False,1,Happy customers,True
+G-da1c9248-cf82-409b-9e6b-42ddb9e724f2,2026-12-08 00:05:33,-0.103,Negative,13,False,True,False,1,Members who feel short-changed,False
+A-14885410997,2026-12-08 00:10:02,-0.979,Negative,142,False,True,False,6,Members who feel short-changed,False
+G-a1eacb11-f0bb-4124-9d90-521ad985b049,2026-12-08 00:10:15,0.202,Positive,7,False,False,False,0,Happy customers,False
+A-14885413963,2026-12-08 00:11:08,0.807,Positive,6,False,False,False,1,Happy customers,False
+A-14885422557,2026-12-08 00:14:15,0.44,Positive,4,False,False,False,0,Happy customers,False
+A-14885430915,2026-12-08 00:17:18,-0.233,Negative,36,False,False,False,1,Happy customers,False
+A-14885433026,2026-12-08 00:18:03,0.869,Positive,7,False,False,False,0,Happy customers,False
+G-c2802357-6865-4ba2-90b9-2a4d39fe9370,2026-12-08 00:20:36,0.914,Positive,14,False,False,False,2,Happy customers,True
+A-14885441146,2026-12-08 00:21:02,-0.837,Negative,42,True,False,True,2,Chasing a refund,False
+G-e6fe0e17-32be-403e-a677-3223c36c8f8e,2026-12-08 00:21:32,-0.445,Negative,37,False,False,False,1,Priced out,True
+A-14885447958,2026-12-08 00:23:31,-0.178,Negative,28,False,True,False,2,Members who feel short-changed,False
+G-4f59119f-9a7d-4f79-85e2-ee0436880960,2026-12-08 00:25:39,0.0,Neutral,6,False,False,False,1,Priced out,False
+A-14885463854,2026-12-08 00:29:23,0.831,Positive,17,False,False,False,0,Happy customers,True
+G-ef4959bc-caf6-41e3-9be1-61d400e67c49,2026-12-08 00:29:40,-0.758,Negative,5,False,False,False,1,Chasing a refund,False
+G-fa54299f-1cc4-41c6-a4d7-7cd9450a8895,2026-12-08 00:31:56,0.0,Neutral,20,False,False,False,0,Other complaints,False
+A-14885479147,2026-12-08 00:35:02,-0.778,Negative,33,False,False,False,3,Chasing a refund,True
+A-14885482379,2026-12-08 00:36:14,0.807,Positive,7,False,False,False,0,Happy customers,False
+A-14885492904,2026-12-08 00:40:03,0.969,Positive,177,False,False,False,4,Let down by the delivery,False
+A-14885496485,2026-12-08 00:41:24,0.96,Positive,221,False,False,False,4,Let down by the delivery,False
+G-a45013c4-676a-4b4d-8039-cebbce61caab,2026-12-08 00:45:25,-0.913,Negative,42,False,False,False,1,Priced out,True
+A-14885508194,2026-12-08 00:45:40,0.572,Positive,14,False,False,False,0,Happy customers,True
+G-494be40e-06d5-445e-91d1-7ba970a0d580,2026-12-08 00:47:22,0.0,Neutral,50,False,False,True,0,Other complaints,False
+G-924c10aa-e2af-4198-806b-3d471da9d145,2026-12-08 00:47:53,-0.753,Negative,17,False,False,False,2,Let down by the delivery,True
+G-b6fc53b0-38a1-4610-86a2-9274dc9e78f9,2026-12-08 00:48:51,0.0,Neutral,5,False,False,False,1,Fighting the app,False
+G-1f7541c4-fe2e-4e13-9f99-5c335b26a9bd,2026-12-08 00:50:26,-0.477,Negative,16,False,False,False,2,Let down by the delivery,True
+G-ed60a373-193c-4243-a927-26d2386a7671,2026-12-08 00:51:04,0.938,Positive,94,False,True,False,5,Happy customers,False
+G-8f9cb75b-59d8-487a-ae99-46f8022c3730,2026-12-08 00:54:31,-0.625,Negative,4,False,False,False,0,Other complaints,False
+A-14885539358,2026-12-08 00:57:11,0.534,Positive,37,False,False,False,1,Happy customers,True
+A-14885543873,2026-12-08 00:58:52,0.25,Positive,14,False,False,False,2,Fighting the app,True
+A-14885554893,2026-12-08 01:02:54,0.765,Positive,3,False,False,False,0,Happy customers,False
+G-4a9da9a3-d836-4789-9efc-93d1d71e45ff,2026-12-08 01:04:32,-0.663,Negative,30,False,False,False,1,Let down by the delivery,True
+A-14885563013,2026-12-08 01:05:54,-0.359,Negative,14,False,False,False,0,Other complaints,True
+A-14885577745,2026-12-08 01:11:20,-0.946,Negative,30,False,False,False,1,Chasing a refund,True
+G-cb1488a8-c957-43c0-bdea-6e4d7f920334,2026-12-08 01:11:45,-0.735,Negative,26,False,False,False,2,Chasing a refund,True
+A-14885593626,2026-12-08 01:17:12,0.0,Neutral,6,False,False,False,1,Priced out,False
+G-f098fd98-3c66-4ece-aaec-95cc693c7160,2026-12-08 01:21:36,-0.696,Negative,50,False,False,False,4,Chasing a refund,True
+A-14885620769,2026-12-08 01:27:31,0.318,Positive,40,False,False,False,1,Fighting the app,True
+G-e6635125-e140-4edf-9653-74adc80d0945,2026-12-08 01:30:07,0.0,Neutral,11,False,False,False,1,Fighting the app,False
+G-d4f08125-209e-49cd-ba4a-09d9645355ea,2026-12-08 01:32:05,0.599,Positive,6,False,False,False,0,Happy customers,False
+G-40d96f71-242c-476f-8eed-5f9238592756,2026-12-08 01:33:57,-0.968,Negative,83,False,False,False,3,Let down by the delivery,False
+A-14885640723,2026-12-08 01:35:04,-0.273,Negative,17,False,False,False,1,Priced out,True
+A-14885647799,2026-12-08 01:37:41,0.866,Positive,18,False,False,False,2,Happy customers,True
+G-411fe943-bee9-4a80-ada2-b0687d3c57e4,2026-12-08 01:41:20,0.0,Neutral,1,False,False,False,0,Happy customers,False
+A-14885674013,2026-12-08 01:47:43,0.0,Neutral,2,False,False,False,0,Happy customers,False
+A-14885680689,2026-12-08 01:50:18,0.771,Positive,8,False,False,False,0,Happy customers,False
+A-14885699865,2026-12-08 01:57:43,-0.607,Negative,32,False,False,False,2,Chasing a refund,True
+A-14885705244,2026-12-08 01:59:52,-0.369,Negative,32,False,False,False,2,Chasing a refund,True
+G-3692c83b-9bbf-451d-922c-819243303253,2026-12-08 02:03:19,0.44,Positive,3,False,False,False,1,Happy customers,False
+G-81133f55-c79e-4c45-a5f7-863ab4644d43,2026-12-08 02:04:18,0.488,Positive,4,False,False,False,0,Other complaints,False
+A-14885728214,2026-12-08 02:08:51,0.44,Positive,5,False,False,False,1,Happy customers,False
+G-e40eb96a-a533-4241-8de6-e7337e78726a,2026-12-08 02:14:09,0.34,Positive,41,False,False,False,0,Other complaints,True
+A-14885746283,2026-12-08 02:15:58,0.784,Positive,10,False,False,False,1,Happy customers,False
+G-fa19523f-625c-4a54-966c-6a9d92818c2b,2026-12-08 02:17:46,-0.795,Negative,91,False,False,False,3,Let down by the delivery,False
+G-1c0b86e6-e40f-4725-94b6-35e60a7e5753,2026-12-08 02:18:25,0.637,Positive,3,False,False,False,1,Happy customers,False
+G-6697ffee-92d4-4f86-8fa7-2a377a979da0,2026-12-08 02:26:19,0.572,Positive,3,False,False,False,0,Happy customers,False
+G-c15180d4-c695-4511-911c-b86f2bc92802,2026-12-08 02:30:18,-0.459,Negative,92,False,False,True,3,Let down by the delivery,False
+G-5d9ef87b-e709-4f03-a377-25cea4df6af9,2026-12-08 02:30:38,0.0,Neutral,4,False,False,False,1,Priced out,False
+G-87d9c652-f9e4-4fc6-8d52-349f51e9054a,2026-12-08 02:31:53,0.44,Positive,3,False,False,False,0,Happy customers,False
+G-8eb21fd4-8878-424f-8f3c-7cd0bd050d73,2026-12-08 02:32:54,0.0,Neutral,6,False,False,False,0,Happy customers,False
+A-14885794364,2026-12-08 02:35:08,-0.18,Negative,32,False,True,False,2,Members who feel short-changed,False
+G-23bf6010-5d24-4a3e-a505-24b91bbbefe2,2026-12-08 02:37:35,0.625,Positive,1,False,False,False,0,Happy customers,False
+A-14885802829,2026-12-08 02:38:32,0.902,Positive,10,False,False,False,1,Happy customers,False
+A-14885804778,2026-12-08 02:39:21,-0.202,Negative,9,False,True,False,2,Members who feel short-changed,False
+A-14885813471,2026-12-08 02:42:54,-0.863,Negative,12,False,False,False,0,Other complaints,True
+G-5b4a617f-ee99-43a1-b4ef-6af3815a5b70,2026-12-08 02:46:47,0.768,Positive,85,False,False,True,4,Chasing a refund,False
+A-14885835214,2026-12-08 02:51:47,0.71,Positive,9,True,False,False,0,Happy customers,False
+G-52819bb3-17e3-4574-86be-74591c952fcd,2026-12-08 02:55:57,0.964,Positive,34,True,False,False,1,Happy customers,True
+A-14885850090,2026-12-08 02:58:01,-0.052,Negative,27,False,False,False,0,Other complaints,True
+A-14885852806,2026-12-08 02:59:11,-0.875,Negative,21,False,False,False,0,Other complaints,True
+A-14885865657,2026-12-08 03:04:37,0.66,Positive,18,False,False,False,1,Happy customers,True
+A-14885880343,2026-12-08 03:10:53,0.862,Positive,41,False,False,False,1,Mixed feelings,True
+A-14885881015,2026-12-08 03:11:11,0.663,Positive,12,False,False,False,2,Happy customers,True
+A-14885884423,2026-12-08 03:12:40,0.872,Positive,8,False,False,False,0,Happy customers,False
+A-14885886560,2026-12-08 03:13:38,0.361,Positive,43,False,False,False,0,Happy customers,True
+A-14885891269,2026-12-08 03:15:40,-0.758,Negative,22,False,False,True,2,Chasing a refund,True
+A-14885897716,2026-12-08 03:18:26,-0.66,Negative,5,False,False,False,2,Chasing a refund,False
+A-14885899192,2026-12-08 03:19:07,0.0,Neutral,7,False,False,False,0,Mixed feelings,False
+A-14885918258,2026-12-08 03:27:23,0.0,Neutral,24,False,False,False,2,Happy customers,False
+A-14885928307,2026-12-08 03:31:44,0.634,Positive,23,False,False,False,0,Other complaints,True
+G-b926ac17-74ef-4f10-a128-4b220d03e877,2026-12-08 03:31:45,0.493,Positive,2,False,False,False,1,Happy customers,False
+A-14885934279,2026-12-08 03:34:18,0.95,Positive,29,False,False,False,3,Happy customers,False
+G-b78aa3a9-4e39-43ed-8717-84df80f2ccc5,2026-12-08 03:35:45,0.67,Positive,3,False,False,False,1,Happy customers,False
+G-5fb16ae2-ba0a-4460-9935-ceec53cad2e0,2026-12-08 03:39:40,0.421,Positive,2,False,False,False,1,Priced out,False
+A-14885947156,2026-12-08 03:40:00,0.944,Positive,34,False,False,False,3,Happy customers,True
+A-14885950960,2026-12-08 03:41:42,0.238,Positive,9,False,False,False,0,Happy customers,False
+A-14885956107,2026-12-08 03:44:01,-0.432,Negative,49,False,False,False,2,Chasing a refund,True
+G-7a7bba92-f8a9-402f-a32b-9fb771a4a676,2026-12-08 03:44:42,0.625,Positive,1,False,False,False,0,Happy customers,False
+G-628a3556-5d56-4db2-a860-bcb916be977a,2026-12-08 03:45:20,-0.103,Negative,13,False,False,False,0,Other complaints,True
+A-14885960373,2026-12-08 03:45:56,0.856,Positive,22,True,False,False,0,Happy customers,True
+A-14885963486,2026-12-08 03:47:21,0.584,Positive,18,False,False,False,2,Happy customers,True
+G-5bfd2a65-f943-4829-8f1d-c9c07fd062a3,2026-12-08 03:50:48,0.0,Neutral,7,False,False,False,0,Happy customers,False
+G-aa9e9cbe-a09c-42dd-9446-239453b561f1,2026-12-08 03:51:08,0.572,Positive,4,False,False,False,0,Happy customers,False
+G-ebde6627-419d-4ce5-a3eb-11b679079774,2026-12-08 03:58:31,0.0,Neutral,16,False,False,False,0,Mixed feelings,False
+A-14885991135,2026-12-08 03:59:54,-0.12,Negative,34,False,False,False,2,Chasing a refund,True
+A-14885991897,2026-12-08 04:00:16,0.34,Positive,36,False,False,False,2,Happy customers,True
+G-3521314c-d97a-485b-baba-c26d02cd8f04,2026-12-08 04:02:18,0.179,Positive,28,True,False,False,1,Fighting the app,True
+G-21a3ae64-004a-4de2-9522-a2feaf3a6aee,2026-12-08 04:04:44,0.831,Positive,18,False,False,False,0,Happy customers,True
+G-8d20334b-971f-42be-97e5-2c6ce39efbe9,2026-12-08 04:07:52,-0.281,Negative,76,False,False,True,5,Chasing a refund,False
+A-14886011395,2026-12-08 04:09:10,0.891,Positive,97,False,False,False,0,Happy customers,False
+A-14886012118,2026-12-08 04:09:30,0.891,Positive,97,False,False,False,0,Happy customers,False
+A-14886013720,2026-12-08 04:10:14,0.891,Positive,97,False,False,False,0,Happy customers,False
+G-34236a39-42ae-4bdc-9c70-afbbe002f8ec,2026-12-08 04:12:21,-0.017,Neutral,26,False,False,True,0,Other complaints,False
+G-1175bf4b-c57e-49fd-a0f8-5be89cb5c640,2026-12-08 04:12:32,-0.103,Negative,12,False,False,False,0,Happy customers,True
+G-fad8ff1c-e6ba-4386-80b9-45d71e18d400,2026-12-08 04:14:24,0.807,Positive,3,False,False,False,2,Happy customers,False
+A-14886023496,2026-12-08 04:14:42,-0.574,Negative,19,False,False,False,0,Other complaints,True
+G-9612f085-bf9d-481c-b909-c629d58d7d85,2026-12-08 04:19:42,0.921,Positive,19,False,False,False,2,Happy customers,True
+A-14886035162,2026-12-08 04:20:02,0.0,Neutral,29,False,False,False,1,Chasing a refund,False
+G-c0dc9d00-46cc-470f-bebf-009fec928743,2026-12-08 04:29:57,0.068,Positive,23,False,False,True,2,Chasing a refund,True
+A-14886091500,2026-12-08 04:46:27,-0.352,Negative,81,False,False,True,1,Fighting the app,False
+G-26f3e623-aade-4d0f-a12a-b096edafff30,2026-12-08 04:46:27,0.44,Positive,3,False,False,False,0,Happy customers,False
+G-c20c0870-e92a-4873-b6a0-fa5362cde8a9,2026-12-08 04:56:35,0.0,Neutral,15,False,False,False,0,Happy customers,False
+G-504351f5-93c7-4dc1-b292-a56a64580445,2026-12-08 04:58:56,-0.25,Negative,26,False,False,False,2,Let down by the delivery,True
+A-14886126112,2026-12-08 05:02:54,-0.784,Negative,24,False,False,False,0,Other complaints,True
+G-8a7718e5-7624-4022-afd8-f919be8ace79,2026-12-08 05:10:27,-0.758,Negative,21,False,False,False,2,Priced out,True
+G-f07c109f-3461-4323-8432-799054ff893d,2026-12-08 05:15:59,-0.572,Negative,28,False,False,False,1,Fighting the app,True
+G-d5c615dc-0aca-4642-a35a-4212514bf0a2,2026-12-08 05:18:12,0.572,Positive,4,False,False,False,0,Happy customers,False
+A-14886195347,2026-12-08 05:35:49,0.878,Positive,9,False,False,False,1,Happy customers,False
+G-d917eb6f-6182-4840-8502-c58a91e67e1e,2026-12-08 05:57:35,0.0,Neutral,46,False,False,False,0,Other complaints,False
+A-14886249871,2026-12-08 06:01:49,0.888,Positive,16,False,False,False,1,Happy customers,True
+A-14886268124,2026-12-08 06:10:20,0.848,Positive,4,False,False,False,1,Happy customers,False
+A-14886285643,2026-12-08 06:18:34,0.0,Neutral,16,False,False,False,0,Other complaints,False
+G-431cd0bb-0bdf-4c6b-bf56-51b1fb80f86a,2026-12-08 06:20:39,0.517,Positive,7,False,False,False,0,Happy customers,False
+G-7c369505-8522-4d79-8e48-b69c8bfcc05f,2026-12-08 06:24:43,-0.361,Negative,3,False,False,False,0,Other complaints,False
+G-70e63d38-d5d8-45bc-a6e4-538e6862047b,2026-12-08 06:28:41,-0.794,Negative,53,False,True,True,2,Members who feel short-changed,False
+G-c6656bea-5018-4555-8340-fafe3ae88dd5,2026-12-08 06:40:24,0.625,Positive,2,False,False,False,0,Happy customers,False
+G-3341d94b-3c01-47ea-a02a-6356a802be42,2026-12-08 07:01:35,0.983,Positive,10,False,False,False,1,Happy customers,False
+G-cf6c5724-e149-4592-8d3a-c248c683d270,2026-12-08 07:02:57,0.511,Positive,5,False,False,False,0,Other complaints,False
+G-dc96fd51-b4b3-4afe-b128-166296c71f9f,2026-12-08 07:19:52,-0.962,Negative,34,False,False,False,0,Other complaints,True
+G-57831414-fd11-4272-b1a1-f086ce4cdf18,2026-12-08 07:22:18,-0.162,Negative,10,False,False,False,0,Other complaints,False
+G-c53659e2-064a-4e51-bcdd-b693fea39959,2026-12-08 07:23:46,0.0,Neutral,8,False,False,False,1,Other complaints,False
+G-93725743-3720-4432-9518-e02f24a81df4,2026-12-08 07:38:41,-0.204,Negative,29,False,True,False,4,Members who feel short-changed,True
+G-486b4447-aecc-4911-91fc-19e90079f4c6,2026-12-08 07:40:56,0.493,Positive,2,False,False,False,0,Happy customers,False
+G-19d0e50e-7b43-4651-8631-978cc4617023,2026-12-08 07:47:53,-0.404,Negative,85,True,False,False,4,Chasing a refund,False
+G-7624df41-5b72-4d31-b6b8-c2e2734af271,2026-12-08 07:48:07,0.864,Positive,15,False,False,False,1,Happy customers,True
+G-bedcc39f-3dbb-418d-a445-b0a4c3f6fc20,2026-12-08 07:53:29,-0.151,Negative,43,False,False,False,1,Priced out,True
+G-1eb8ba05-e4f9-447c-8bfb-ee68e841e41c,2026-12-08 07:55:50,0.0,Neutral,1,False,False,False,0,Happy customers,False
+G-822deb4a-9188-4785-a3b9-580cc82f6608,2026-12-08 07:56:27,-0.426,Negative,17,False,False,False,2,Chasing a refund,True
+G-5945d83f-9087-45b0-add3-0b53512d3972,2026-12-08 07:59:37,0.0,Neutral,37,False,False,False,1,Let down by the delivery,False
+G-f18faa9c-5809-4f39-8396-9616b9cdcf8b,2026-12-08 07:59:53,0.577,Positive,1,False,False,False,0,Happy customers,False
+G-2e8f0256-8126-46b3-8687-66a70122b088,2026-12-08 08:06:57,0.637,Positive,5,False,False,False,1,Happy customers,False
+G-b4a94ad6-d31f-4435-a15f-3270c2af6bdb,2026-12-08 08:18:30,0.44,Positive,2,False,False,False,0,Happy customers,False
+G-af67e94e-594f-495b-8902-10d5f34ed3b0,2026-12-08 08:31:36,0.226,Positive,3,False,False,False,1,Happy customers,False
+G-783cfeb3-0c37-49fd-a8b6-5d843c6cdee2,2026-12-08 08:55:05,-0.477,Negative,18,False,False,False,1,Fighting the app,True
+G-3bf1e8fa-3bcb-40f0-bf4a-0524f1832fb2,2026-12-08 09:04:47,0.178,Positive,51,False,True,False,3,Happy customers,True
+G-618d2b05-4a28-42ca-85b2-c2461b6b0cbb,2026-12-08 09:31:41,0.0,Neutral,28,False,False,False,0,Other complaints,False
+G-7000bfc7-2af6-4af1-8129-6c559e06c199,2026-12-08 09:42:21,0.656,Positive,10,False,False,False,0,Happy customers,False
+G-118f3fb1-a7b0-4e01-83c3-0cc16ce6ee9f,2026-12-08 10:00:23,0.659,Positive,1,False,False,False,0,Happy customers,False
+G-d1f471e9-8568-42db-96e8-0c9906896cc4,2026-12-08 10:22:11,0.557,Positive,93,True,False,False,0,Other complaints,False
+G-8a5c1ed7-1de3-4cab-b971-2dd3269ec7a8,2026-12-08 10:25:54,0.572,Positive,1,False,False,False,0,Happy customers,False
+G-6f482030-5f49-45f4-b464-1cfce2619413,2026-12-08 10:26:55,0.0,Neutral,19,False,False,False,1,Happy customers,False
+G-83c62461-b4d8-4790-829f-74f34798f529,2026-12-08 10:32:09,-0.626,Negative,35,False,False,False,2,Priced out,True
+G-4dae8016-ebce-4e46-9b46-b7d2d5075bcf,2026-12-08 10:36:33,0.0,Neutral,31,False,False,False,1,Chasing a refund,False
+G-80b6b178-036e-412e-8a0b-5a97c2315e3e,2026-12-08 10:40:08,-0.0,Neutral,80,False,False,False,3,Let down by the delivery,False
+G-7adaaac3-6968-49cc-9e81-e47065b9d345,2026-12-08 10:47:00,0.421,Positive,1,False,False,False,0,Happy customers,False
+G-1f24d0b6-dca5-407f-b36e-c42e10e58337,2026-12-08 10:55:31,-0.768,Negative,85,False,False,False,2,Let down by the delivery,False
+G-00f70903-547b-435f-b942-1734e4d65ee9,2026-12-08 11:00:12,-0.735,Negative,4,False,False,False,0,Happy customers,False
+G-eabec1da-0f90-4bba-9300-1e17bda66d93,2026-12-08 11:11:51,-0.648,Negative,55,False,False,False,2,Chasing a refund,True
+G-92000374-c88d-4321-901b-71d4c9926e92,2026-12-08 11:16:15,-0.817,Negative,21,False,False,False,0,Other complaints,True
+G-bfad5a99-1315-4faa-ba06-e39226a9e66a,2026-12-08 11:24:10,0.077,Positive,17,False,False,False,1,Chasing a refund,True
+G-8449aee1-10cf-4b48-9e91-487f96a6d654,2026-12-08 11:55:47,0.421,Positive,1,False,False,False,0,Happy customers,False
+G-b25ba6b1-e17f-47d1-b415-b03b6c688fa0,2026-12-08 11:56:40,-0.975,Negative,79,False,False,False,4,Chasing a refund,False
+G-f478f458-1e91-4709-b9d0-d6851887ef1b,2026-12-08 12:02:18,0.0,Neutral,8,False,False,False,0,Happy customers,False
+G-2661cb50-7b63-4818-84fa-8d8a3a745dc3,2026-12-08 12:33:10,-0.781,Negative,78,False,False,False,0,Other complaints,False
+G-860d6881-9896-487e-a157-4839610f18e7,2026-12-08 12:36:59,0.493,Positive,3,False,False,False,0,Mixed feelings,False
+G-3d51b046-2de1-4356-9b36-dfa97cbd91cc,2026-12-08 12:53:48,0.105,Positive,54,False,False,False,1,Mixed feelings,True
+G-174b30a8-1208-447d-91f7-36e24956dab6,2026-12-08 13:30:06,0.892,Positive,32,False,False,False,2,Happy customers,True
+G-831211c6-e1aa-40ae-b96f-33c2cd6775c1,2026-12-08 13:37:47,0.382,Positive,9,False,False,False,0,Other complaints,False
+G-fa5e1fa6-3e24-49ef-b67b-57b08053274e,2026-12-08 13:41:24,0.493,Positive,2,False,False,False,0,Happy customers,False
+G-bc39c091-1613-492d-b701-7e26bbde2d78,2026-12-08 13:43:33,0.421,Positive,93,False,False,False,2,Let down by the delivery,False
+G-413da8e2-7660-4f05-a4d9-4312751c9a0c,2026-12-08 13:45:19,-0.606,Negative,87,False,False,True,2,Let down by the delivery,False
+G-8ac29103-f7cc-48b0-83f1-da8490bcac84,2026-12-08 14:09:13,0.727,Positive,3,False,False,False,1,Happy customers,False
+G-7528625c-48b3-4cb8-89db-382e9bbbb252,2026-12-08 14:24:22,-0.62,Negative,11,False,False,False,1,Priced out,False
+G-6fdfac3a-bc0d-44f2-ac79-a9f79b417eec,2026-12-08 14:30:10,0.701,Positive,40,False,False,False,2,Chasing a refund,True
+G-1b766af2-2f34-4a26-a13e-6339337982c1,2026-12-08 14:32:09,-0.866,Negative,100,False,False,False,5,Chasing a refund,False
+G-24093f31-a682-4e3a-bf3d-563d9c61b238,2026-12-08 14:38:07,0.625,Positive,12,False,False,False,0,Happy customers,True
+G-413b8d44-de24-4498-9b47-4e591f804b36,2026-12-08 14:57:40,0.0,Neutral,7,False,False,False,1,Priced out,False
+G-0fd31771-1a40-4f6b-a6b9-a4ffd2c2ae0a,2026-12-08 14:59:11,0.44,Positive,1,False,False,False,0,Happy customers,False
+G-fda469b5-26c5-44bd-a091-5adb4f3a38d4,2026-12-08 15:03:02,0.7,Positive,49,False,False,False,3,Let down by the delivery,True
+G-ce71e38d-5f36-43be-bd9b-dd5b86a09ce5,2026-12-08 15:04:28,-0.4,Negative,13,False,False,False,1,Let down by the delivery,True
+G-46613f7d-141b-4aca-901a-bc234e9e876a,2026-12-08 15:04:46,0.765,Positive,3,False,False,False,0,Mixed feelings,False
+G-e6d99301-1480-4a71-9901-bc32ce0a4c26,2026-12-08 15:05:27,0.586,Positive,2,False,False,False,0,Happy customers,False
+G-1fcd7090-85b2-42e2-9cd1-421b84769c75,2026-12-08 15:07:27,-0.327,Negative,17,False,False,False,1,Priced out,True
+G-a372510b-1804-4784-89fd-dc55eda478dd,2026-12-08 15:18:11,0.44,Positive,6,False,False,False,0,Other complaints,False
+G-095ce9a8-464d-448b-bfd6-b3433ffff706,2026-12-08 15:33:48,0.44,Positive,2,False,False,False,0,Happy customers,False
+G-2902f7da-96a8-4a3d-9dff-4d92a80bf585,2026-12-08 15:38:41,0.867,Positive,43,False,False,False,1,Happy customers,True
+G-ceeb752c-7295-4c69-aece-aacdcc2ee334,2026-12-08 15:48:49,0.888,Positive,23,True,False,False,1,Happy customers,True
+G-6228d06d-e243-4a0d-8d2d-e594e877dc4f,2026-12-08 15:49:21,0.0,Neutral,2,False,False,False,0,Happy customers,False
+G-d2a31cd5-d33d-448c-a4c6-70dee52aae25,2026-12-08 15:49:49,-0.813,Negative,73,False,False,True,3,Chasing a refund,False
+G-5b1f7ce0-270b-4146-a110-e3a81e1606bc,2026-12-08 15:51:55,-0.775,Negative,85,False,False,False,3,Chasing a refund,False
+G-5c37b781-077f-4058-a019-a42fe137c6f1,2026-12-08 15:55:04,0.582,Positive,18,False,False,False,1,Happy customers,True
+G-1acf64d2-7775-4121-9036-8b12a43f7fd9,2026-12-08 15:58:54,0.586,Positive,5,False,False,False,0,Happy customers,False
+G-571385dd-9d0a-4792-9912-397b0333e8a5,2026-12-08 16:00:05,0.0,Neutral,12,False,False,False,0,Happy customers,False
+G-8f84b204-c635-4035-aef7-f87af313c802,2026-12-08 16:00:24,-0.386,Negative,18,False,False,False,0,Other complaints,True
+G-7ec56b4a-e3f3-4066-9385-180f2a6fcd10,2026-12-08 16:06:57,0.838,Positive,24,False,False,False,2,Happy customers,True
+G-db9aa98c-6bef-4453-8e6d-77a6f49b407b,2026-12-08 16:09:47,-0.101,Negative,22,False,False,False,1,Priced out,True
+G-bc488249-db8d-4c90-acb1-dd439269e985,2026-12-08 16:15:23,-0.54,Negative,83,False,False,False,2,Chasing a refund,False
+G-f219846e-72aa-43da-8a8f-1062fccd67f7,2026-12-08 16:15:49,0.708,Positive,16,False,False,False,0,Happy customers,True
+G-056cd62f-6bc5-4b99-882c-bcdd9d0e6208,2026-12-08 16:27:02,-0.743,Negative,89,False,True,False,3,Members who feel short-changed,False
+G-193b55c8-5eed-4d17-8b0b-0fd9a825e302,2026-12-08 16:37:20,0.499,Positive,6,False,False,False,0,Other complaints,False
+G-05d586de-7e94-4e1b-93d1-7f791e93529e,2026-12-08 16:40:50,-0.262,Negative,25,False,False,False,1,Happy customers,True
+G-bf848373-b88c-476c-af23-c102e6934e7d,2026-12-08 16:46:08,0.0,Neutral,36,False,False,True,3,Let down by the delivery,False
+G-4c70b1f3-7fcc-41fd-b20c-320d6f136e98,2026-12-08 16:53:48,0.637,Positive,10,False,False,False,1,Happy customers,False
+G-57a3f3ba-5c1c-4607-94bd-f2f3a4024c85,2026-12-08 16:55:11,-0.626,Negative,95,False,False,True,6,Chasing a refund,False
+G-7764ca84-b6bd-43de-bafd-af1650ca38fe,2026-12-08 16:56:05,0.0,Neutral,13,False,False,False,0,Happy customers,False
+G-f647679f-165a-48a0-889d-ea4e2e4c2d2b,2026-12-08 17:01:01,0.0,Neutral,1,False,False,False,0,Happy customers,False
+G-57645217-0339-4088-a55f-ea10d1569704,2026-12-08 17:01:45,-0.765,Negative,8,False,False,False,2,Let down by the delivery,False
+G-2c87ea18-da72-48a5-a2e6-676a5d29e5a6,2026-12-08 17:06:42,0.226,Positive,10,False,False,False,0,Other complaints,False
+G-997a0940-4b62-471f-9498-21be077cd9d4,2026-12-08 17:08:39,0.625,Positive,53,False,True,False,2,Members who feel short-changed,True
+G-ab2747e8-5107-4fde-ac94-bb3c2333a50f,2026-12-08 17:14:05,0.586,Positive,19,False,False,True,1,Other complaints,True
+G-c00edc38-9082-42c4-8a05-5c2406ce3421,2026-12-08 17:25:34,0.625,Positive,3,False,False,False,1,Happy customers,False
+G-97ca7fd9-b96a-486d-970d-ce1b4549a5a7,2026-12-08 17:45:20,0.637,Positive,2,False,False,False,1,Happy customers,False
+G-520443a0-4a26-47e7-afd9-0d7c651c3847,2026-12-08 18:04:04,0.468,Positive,56,False,False,False,1,Chasing a refund,False
+G-2861738d-210f-4088-ad14-b189fda6f2e2,2026-12-08 18:08:45,0.91,Positive,13,False,False,False,0,Happy customers,True
+G-3cdd9a7a-a335-4662-8dd9-cde6cdf6fd7d,2026-12-08 18:13:13,-0.382,Negative,7,False,False,False,1,Fighting the app,False
+G-71b1109c-960b-4c28-8887-366dd3149604,2026-12-08 18:14:12,0.471,Positive,4,False,False,False,0,Happy customers,False
+G-f96c6fae-9251-4fdb-84f3-f33628709059,2026-12-08 18:22:42,0.0,Neutral,1,False,False,False,0,Happy customers,False
+G-aaa9fe7a-f96f-4072-a450-8c2b970c4389,2026-12-08 18:24:58,-0.427,Negative,45,False,False,True,1,Let down by the delivery,True
+G-a98b72c7-ab0e-4918-b629-992c8b2be8fc,2026-12-08 18:35:07,-0.721,Negative,39,False,False,False,2,Let down by the delivery,False
+G-35cc88fc-ef00-4767-bd38-a12c4ebd26d7,2026-12-08 18:37:21,-0.382,Negative,38,False,False,True,1,Chasing a refund,True
+G-87204f1a-771c-44c4-97a3-dc915c0065c5,2026-12-08 18:38:53,0.402,Positive,6,False,False,False,1,Fighting the app,False
+G-3e805728-bfef-4167-b290-9cce8c9e5982,2026-12-08 18:49:24,0.0,Neutral,29,False,False,False,1,Mixed feelings,False
+G-0e34d823-c19d-43d3-a69b-ed15afd3f258,2026-12-08 18:51:38,0.44,Positive,9,False,False,False,0,Happy customers,False
+G-cf002d09-6e0e-4667-8b11-8d7dfc6614fc,2026-12-08 18:52:56,0.741,Positive,1,False,False,False,0,Happy customers,False
+G-0b2638a5-296d-487e-8ba0-b9dfdbfb15cc,2026-12-08 18:54:42,-0.538,Negative,12,False,False,False,0,Other complaints,True
+G-4cab6b5a-f235-4fef-a69f-689d3dddb50a,2026-12-08 19:02:57,0.625,Positive,2,False,False,False,1,Happy customers,False
+G-579e93bb-2489-4af2-a90e-ce7bcea32b59,2026-12-08 19:04:56,0.883,Positive,21,False,False,False,1,Happy customers,True
+G-0888109e-0620-4790-a010-0a6033dc16e1,2026-12-08 19:10:55,-0.226,Negative,49,False,False,False,1,Fighting the app,True
+G-fe2a2a08-bbb9-4641-9170-d848983fc5e2,2026-12-08 19:12:11,-0.729,Negative,71,False,True,True,1,Members who feel short-changed,False
+G-6d326053-9156-4394-a1d5-1018827bf29d,2026-12-08 19:12:29,0.572,Positive,2,False,False,False,0,Happy customers,False
+G-e88f2509-53b3-4538-a81a-0f45a8bceef0,2026-12-08 19:13:31,0.475,Positive,13,False,False,False,0,Happy customers,True
+G-57a5de84-417d-4b21-8901-0c2bc2e76246,2026-12-08 19:16:23,-0.524,Negative,25,False,False,False,1,Let down by the delivery,True
+G-0c6acee3-efc6-477d-a1ce-2015c0f97209,2026-12-08 19:22:36,0.857,Positive,43,False,False,False,0,Happy customers,False
+G-b06c6549-9040-4de5-9b97-0bd4a4b7cb5f,2026-12-08 19:30:04,0.103,Positive,24,False,False,True,2,Chasing a refund,True
+G-d95852b2-c1e3-453c-9337-fe88bfab8d02,2026-12-08 19:33:16,-0.103,Negative,13,False,False,False,1,Priced out,True
+G-90da3f75-3e92-4eb4-a3e5-efbeef7d2fa9,2026-12-08 19:34:30,0.0,Neutral,29,False,False,False,2,Happy customers,False
+G-a594c71d-57a5-495d-895f-178d75fd8a54,2026-12-08 19:37:49,-0.504,Negative,78,False,False,False,3,Let down by the delivery,False
+G-f3f460df-0001-4c16-b120-704955f7e9ec,2026-12-08 19:43:41,-0.494,Negative,7,False,False,False,1,Let down by the delivery,False
+G-527a4a4b-96e3-43c2-bfb3-d007af7617df,2026-12-08 19:46:01,0.0,Neutral,7,False,False,False,1,Priced out,False
+G-b696ae7f-eec8-48c3-be25-6ad9817a6272,2026-12-08 19:46:16,0.637,Positive,2,False,False,False,0,Happy customers,False
+G-dc2deebb-69cf-4a30-8574-cd2aab4769a2,2026-12-08 19:48:02,-0.477,Negative,5,False,False,False,2,Priced out,False
+G-a6c80478-a8a0-4ab6-90f0-ad2432834a6a,2026-12-08 19:57:48,0.891,Positive,22,False,False,False,1,Happy customers,True
+G-f67dcd26-c579-496f-b220-fac545348203,2026-12-08 19:58:03,-0.296,Negative,24,False,False,False,2,Fighting the app,True
+G-921aaf46-6cc9-4bca-baa6-bdcf5f3d8103,2026-12-08 19:58:30,0.791,Positive,6,False,False,False,2,Happy customers,False
+G-cc500ab7-fc11-4a91-b602-e48bee5f294b,2026-12-08 20:05:02,0.44,Positive,1,False,False,False,0,Happy customers,False
+G-adf946e6-bc17-4f3c-99c4-de6cff308f95,2026-12-08 20:16:16,0.0,Neutral,1,False,False,False,1,Happy customers,False
+G-4160909d-37d7-4544-9679-31cd8e18653a,2026-12-08 20:18:02,-0.922,Negative,59,False,False,False,4,Let down by the delivery,True
+G-71c983d4-696f-47ce-973a-fa48e18a95b3,2026-12-08 20:42:41,0.0,Neutral,4,False,False,False,1,Let down by the delivery,False
+G-ae6ff33c-3b66-4b73-b413-6446ee746291,2026-12-08 20:45:12,0.527,Positive,3,False,False,False,1,Happy customers,False

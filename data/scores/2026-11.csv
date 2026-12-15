@@ -477,7 +477,6 @@ G-64a45d27-32b7-491d-b8d0-e70aac9851ff,2026-11-02 15:55:49,0.0,Neutral,13,False,
 A-14742450743,2026-11-02 15:56:31,-0.439,Negative,40,False,False,False,1,Let down by the delivery,True
 G-a67a1b6d-8f8b-4610-b3f1-a4d2368e04f3,2026-11-02 15:56:49,-0.225,Negative,8,False,False,False,1,Fighting the app,False
 G-d12b6dd7-177e-4ab9-be10-57af508d628b,2026-11-02 16:00:56,-0.771,Negative,45,False,True,False,1,Members who feel short-changed,False
-G-b403976a-660a-4660-baff-07971bfa3313,2026-11-02 16:10:01,0.0,Neutral,48,False,False,False,2,Let down by the delivery,False
 G-b1506ae9-51d0-487a-9f95-ab5bd0bd8da3,2026-11-02 16:15:06,0.659,Positive,1,False,False,False,0,Happy customers,False
 G-632b07ae-ae21-4333-81ab-d44706f3e0cd,2026-11-02 16:16:53,0.309,Positive,10,False,False,True,0,Other complaints,False
 G-4a378e17-aaaa-497b-9079-1674215cb2e8,2026-11-02 16:27:12,0.625,Positive,6,False,False,False,1,Happy customers,False
@@ -7896,7 +7895,6 @@ A-14851116573,2026-11-29 20:43:57,0.848,Positive,4,False,False,False,0,Happy cus
 A-14851125684,2026-11-29 20:47:03,0.625,Positive,17,False,False,False,0,Happy customers,True
 A-14851126857,2026-11-29 20:47:27,-0.66,Negative,5,False,False,False,0,Other complaints,False
 A-14851132836,2026-11-29 20:49:30,-0.361,Negative,44,False,False,False,0,Other complaints,True
-G-568b7ba8-88ff-4af5-bce4-2657a1ea11b3,2026-11-29 20:54:35,0.291,Positive,86,False,False,False,1,Fighting the app,False
 A-14851149414,2026-11-29 20:55:14,0.597,Positive,27,False,False,True,0,Other complaints,False
 A-14851150521,2026-11-29 20:55:35,-0.318,Negative,48,False,False,False,3,Let down by the delivery,True
 A-14851154971,2026-11-29 20:57:07,-0.666,Negative,16,False,False,False,2,Let down by the delivery,True

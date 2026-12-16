@@ -280,7 +280,6 @@ G-690e05b0-1538-4b7f-9b9e-bf5ed106e57b,2026-10-01 23:35:31,0.0,Neutral,15,False,
 G-ff0bdb3e-340e-4c25-bdfb-caa51544a4dd,2026-10-01 23:40:31,0.625,Positive,2,False,False,False,1,Happy customers,False
 G-30be4136-9f29-4641-aaec-a3a7178e60ea,2026-10-02 00:10:35,-0.17,Negative,27,False,False,True,0,Other complaints,True
 G-4bc208c0-54d5-476a-a930-3b87c1e85b8b,2026-10-02 00:25:49,0.296,Positive,2,False,False,False,0,Happy customers,False
-G-382958e9-a316-411a-9952-383cc8fabce1,2026-10-02 00:38:36,-0.477,Negative,1,False,False,False,0,Other complaints,False
 G-e2131b51-2753-4532-a661-e8a901620d8f,2026-10-02 00:44:39,0.511,Positive,1,False,False,False,0,Happy customers,False
 G-2f1438ad-4c93-4750-b2c3-f4a766cf9e87,2026-10-02 01:20:58,-0.103,Negative,2,False,False,False,0,Mixed feelings,False
 G-e1249ccf-c8ff-483c-b6e9-a42f87178e9f,2026-10-02 01:23:08,-0.226,Negative,4,False,False,False,2,Let down by the delivery,False
@@ -1032,7 +1031,6 @@ G-edf6c04e-6c26-496a-8d85-6a17ded93a21,2026-10-04 11:45:52,-0.941,Negative,35,Fa
 G-7f04f7df-cbde-4f59-be52-dd4f633b70b0,2026-10-04 11:48:42,0.625,Positive,1,False,False,False,0,Happy customers,False
 G-882ea27d-439e-4e9e-b2e6-87b7f390478b,2026-10-04 11:52:57,0.174,Positive,69,False,False,False,3,Chasing a refund,True
 G-769a9f7e-8e93-450d-a5ef-819f6f2b159b,2026-10-04 11:56:07,0.791,Positive,12,False,False,False,1,Happy customers,True
-G-119cebbb-47f7-48df-ba77-e7230403f577,2026-10-04 12:00:18,-0.103,Negative,48,False,False,True,2,Let down by the delivery,True
 G-334d0d2c-d04b-4dd2-a3ab-86d52e285be0,2026-10-04 12:02:06,-0.296,Negative,15,False,False,True,1,Fighting the app,True
 G-15f27953-fafc-4a0a-8a07-d160524e755b,2026-10-04 12:04:11,0.318,Positive,5,False,False,False,1,Happy customers,False
 G-80a58794-298f-4edd-ac59-8b3128e303c8,2026-10-04 12:04:19,0.637,Positive,2,False,False,False,1,Happy customers,False
@@ -2222,7 +2220,6 @@ G-ea70641d-ba6b-466c-9180-c89c93c5cb8a,2026-10-09 10:30:05,0.44,Positive,6,False
 G-0c189a2d-9a50-44a8-a688-c7dfcf6c019e,2026-10-09 10:37:10,-0.38,Negative,63,False,False,False,1,Mixed feelings,True
 G-4268f083-c47d-4489-93dd-ae667585e3b1,2026-10-09 10:44:11,0.0,Neutral,7,False,False,False,0,Happy customers,False
 G-a6413937-ca7c-4afc-aee8-2c498d7a65a2,2026-10-09 10:44:34,0.726,Positive,7,False,False,False,2,Happy customers,False
-G-f0c16421-19d6-4930-8c31-484dfbae40dd,2026-10-09 10:50:55,-0.557,Negative,33,False,False,False,1,Fighting the app,True
 G-517ef31f-7e5c-4175-8bfa-f9356996badc,2026-10-09 10:56:57,-0.477,Negative,5,False,False,False,1,Other complaints,False
 G-cb09dab5-735e-4a92-8369-4f4cf4ba9b15,2026-10-09 11:04:04,0.318,Positive,3,False,False,False,0,Happy customers,False
 G-c25508a3-aa79-4aa8-b840-2229d6aa49fd,2026-10-09 11:04:20,-0.103,Negative,69,False,False,True,2,Let down by the delivery,True

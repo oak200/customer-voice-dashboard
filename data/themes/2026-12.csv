@@ -3450,6 +3450,7 @@ G-b2bd35ca-56d1-41d3-8d43-b89dd1a4f060,2026-12-06 18:45:46,Customer support
 G-b2bd35ca-56d1-41d3-8d43-b89dd1a4f060,2026-12-06 18:45:46,Membership and promos
 G-b2bd35ca-56d1-41d3-8d43-b89dd1a4f060,2026-12-06 18:45:46,Food quality
 A-14880421848,2026-12-06 18:46:28,Late or slow delivery
+A-14880422349,2026-12-06 18:46:38,Easy and convenient
 A-14880425260,2026-12-06 18:47:32,Food quality
 G-e928a67b-381b-4489-b0f1-2258058eb2c7,2026-12-06 18:50:21,Drivers and couriers
 G-e928a67b-381b-4489-b0f1-2258058eb2c7,2026-12-06 18:50:21,Grocery substitutions
@@ -7791,9 +7792,6 @@ G-9d7c0319-283c-4454-8c48-a70d3a64e735,2026-12-13 23:42:50,Fees and prices
 A-14909948169,2026-12-13 23:44:26,Fees and prices
 G-a09e5b77-c8e3-45f2-83cf-ec1fa3f1d33d,2026-12-13 23:44:36,App bugs and glitches
 G-a09e5b77-c8e3-45f2-83cf-ec1fa3f1d33d,2026-12-13 23:44:36,Easy and convenient
-G-595d8922-1ecf-49e5-8865-2668b197816b,2026-12-13 23:50:56,Wrong or missing items
-G-595d8922-1ecf-49e5-8865-2668b197816b,2026-12-13 23:50:56,Customer support
-G-595d8922-1ecf-49e5-8865-2668b197816b,2026-12-13 23:50:56,Account and payment
 G-606c23bb-9d4f-4949-a897-933c4ca85d69,2026-12-13 23:51:03,Customer support
 G-606c23bb-9d4f-4949-a897-933c4ca85d69,2026-12-13 23:51:03,App bugs and glitches
 G-0d0fbae4-5a3e-4fb4-952e-6e1b9ae6b0ac,2026-12-13 23:51:28,Wrong or missing items
@@ -8467,29 +8465,81 @@ G-de14c962-d0c8-4ecd-9423-97c9bf8fe21b,2026-12-15 11:09:37,Food quality
 G-00892230-11a3-4807-b76d-a3223b713d41,2026-12-15 11:44:48,Drivers and couriers
 G-00892230-11a3-4807-b76d-a3223b713d41,2026-12-15 11:44:48,Food quality
 G-6a0c5fbd-78c6-46d4-9b9f-816f868b2b5b,2026-12-15 12:09:55,Drivers and couriers
+A-14915971561,2026-12-15 12:27:55,Fees and prices
+A-14915971561,2026-12-15 12:27:55,Membership and promos
+A-14916062573,2026-12-15 12:53:36,Easy and convenient
+A-14916104349,2026-12-15 13:05:20,Drivers and couriers
+A-14916116121,2026-12-15 13:08:35,Refunds and charges
+A-14916116121,2026-12-15 13:08:35,Drivers and couriers
+A-14916116121,2026-12-15 13:08:35,Customer support
+A-14916155359,2026-12-15 13:19:27,Drivers and couriers
+A-14916155359,2026-12-15 13:19:27,Membership and promos
 G-bdf0fbd3-c007-4c2c-ae04-73ad3d738a6e,2026-12-15 13:20:34,Food quality
+A-14916160576,2026-12-15 13:20:53,Fees and prices
 G-bd5648dc-f175-4095-8b12-a5ef33bfb136,2026-12-15 13:22:29,Wrong or missing items
 G-bd5648dc-f175-4095-8b12-a5ef33bfb136,2026-12-15 13:22:29,Refunds and charges
 G-bd5648dc-f175-4095-8b12-a5ef33bfb136,2026-12-15 13:22:29,Membership and promos
 G-bd5648dc-f175-4095-8b12-a5ef33bfb136,2026-12-15 13:22:29,Food quality
+A-14916202772,2026-12-15 13:32:34,Refunds and charges
+A-14916202772,2026-12-15 13:32:34,Fees and prices
+A-14916202772,2026-12-15 13:32:34,Membership and promos
+A-14916214415,2026-12-15 13:35:48,Fees and prices
+A-14916214415,2026-12-15 13:35:48,Drivers and couriers
+A-14916220418,2026-12-15 13:37:26,Fees and prices
+A-14916225181,2026-12-15 13:38:45,Wrong or missing items
+A-14916225181,2026-12-15 13:38:45,Refunds and charges
+A-14916225181,2026-12-15 13:38:45,Drivers and couriers
 G-ea0d2e65-9d0b-4326-a1cc-a2a106730e99,2026-12-15 13:43:55,Refunds and charges
 G-ea0d2e65-9d0b-4326-a1cc-a2a106730e99,2026-12-15 13:43:55,Fees and prices
 G-ea0d2e65-9d0b-4326-a1cc-a2a106730e99,2026-12-15 13:43:55,Drivers and couriers
 G-ea0d2e65-9d0b-4326-a1cc-a2a106730e99,2026-12-15 13:43:55,Food quality
 G-96121563-b9a1-4c25-b7f0-843c5b937a00,2026-12-15 13:53:38,Easy and convenient
 G-af5b1688-6fbc-4dd2-a71c-86f5a183e60c,2026-12-15 13:56:26,Easy and convenient
+A-14916317805,2026-12-15 14:04:41,Refunds and charges
+A-14916317805,2026-12-15 14:04:41,Fees and prices
+A-14916317805,2026-12-15 14:04:41,Customer support
+A-14916317805,2026-12-15 14:04:41,Membership and promos
+A-14916317805,2026-12-15 14:04:41,Grocery substitutions
+A-14916322434,2026-12-15 14:05:56,Customer support
+A-14916322434,2026-12-15 14:05:56,App bugs and glitches
+A-14916383472,2026-12-15 14:22:56,Wrong or missing items
+A-14916383472,2026-12-15 14:22:56,Refunds and charges
+A-14916383472,2026-12-15 14:22:56,Drivers and couriers
+A-14916383472,2026-12-15 14:22:56,Account and payment
+A-14916384437,2026-12-15 14:23:12,Late or slow delivery
+A-14916384437,2026-12-15 14:23:12,Refunds and charges
+A-14916384437,2026-12-15 14:23:12,Fees and prices
+A-14916384437,2026-12-15 14:23:12,Drivers and couriers
+A-14916384437,2026-12-15 14:23:12,Customer support
+A-14916384710,2026-12-15 14:23:17,Membership and promos
+A-14916384710,2026-12-15 14:23:17,Easy and convenient
+A-14916398057,2026-12-15 14:26:59,Refunds and charges
+A-14916423989,2026-12-15 14:34:15,Fees and prices
+A-14916423989,2026-12-15 14:34:15,Grocery substitutions
+A-14916464072,2026-12-15 14:45:31,Fees and prices
+A-14916464072,2026-12-15 14:45:31,Drivers and couriers
 G-f61b9585-7439-4cdc-ac65-6adf60a9930c,2026-12-15 14:51:24,Refunds and charges
 G-f61b9585-7439-4cdc-ac65-6adf60a9930c,2026-12-15 14:51:24,Account and payment
+A-14916488588,2026-12-15 14:52:22,Wrong or missing items
 G-73d6c83d-d73a-4272-9d5d-63f7cca3e3b9,2026-12-15 14:53:33,Easy and convenient
 G-c99f7296-ef02-4a02-ba90-8f7454d9ba2f,2026-12-15 15:01:27,Fees and prices
+A-14916524328,2026-12-15 15:02:30,Membership and promos
 G-14d02659-5280-483b-80e8-a6278b32d5f1,2026-12-15 15:14:31,Fees and prices
 G-ba19d3d0-11d0-4303-85f9-3f9ba6e0ec20,2026-12-15 15:21:42,App bugs and glitches
+A-14916601371,2026-12-15 15:24:27,Drivers and couriers
+A-14916601371,2026-12-15 15:24:27,Customer support
+A-14916601371,2026-12-15 15:24:27,Easy and convenient
+A-14916638355,2026-12-15 15:35:05,Easy and convenient
 G-e39294f1-cbdf-438e-a8cf-fa5ddb34cacc,2026-12-15 15:35:45,Customer support
+A-14916706822,2026-12-15 15:54:54,Easy and convenient
 G-81ef2fa2-13ac-4d47-b1d8-67a260770075,2026-12-15 15:57:23,Easy and convenient
 G-dad89c85-1dc3-48b1-b540-f91a94e7cd0f,2026-12-15 15:59:19,Drivers and couriers
+A-14916760726,2026-12-15 16:10:32,Grocery substitutions
+A-14916760726,2026-12-15 16:10:32,Easy and convenient
 G-41d1a365-00a7-4e93-a17d-c0c1a43fbb3a,2026-12-15 16:11:57,Fees and prices
 G-41d1a365-00a7-4e93-a17d-c0c1a43fbb3a,2026-12-15 16:11:57,Drivers and couriers
 G-41d1a365-00a7-4e93-a17d-c0c1a43fbb3a,2026-12-15 16:11:57,Account and payment
+A-14916774115,2026-12-15 16:14:23,Fees and prices
 G-70033731-ecb9-4469-9466-f500b02d21df,2026-12-15 16:15:39,Refunds and charges
 G-70033731-ecb9-4469-9466-f500b02d21df,2026-12-15 16:15:39,App bugs and glitches
 G-70033731-ecb9-4469-9466-f500b02d21df,2026-12-15 16:15:39,Account and payment
@@ -8498,7 +8548,416 @@ G-d19c45be-bf8a-411e-8a57-c74c4285cbd1,2026-12-15 16:20:59,Wrong or missing item
 G-d19c45be-bf8a-411e-8a57-c74c4285cbd1,2026-12-15 16:20:59,Drivers and couriers
 G-d19c45be-bf8a-411e-8a57-c74c4285cbd1,2026-12-15 16:20:59,Membership and promos
 G-d19c45be-bf8a-411e-8a57-c74c4285cbd1,2026-12-15 16:20:59,Grocery substitutions
+A-14916816477,2026-12-15 16:26:47,App bugs and glitches
 G-3bbc492e-17c2-44e8-9af8-5d1dd73de016,2026-12-15 16:27:32,Fees and prices
+A-14916837853,2026-12-15 16:33:02,Easy and convenient
+A-14916840889,2026-12-15 16:33:56,Refunds and charges
+A-14916840889,2026-12-15 16:33:56,Fees and prices
+A-14916840889,2026-12-15 16:33:56,Customer support
+A-14916840889,2026-12-15 16:33:56,Membership and promos
 G-01817e4b-6132-4e80-a337-92d6abc15d46,2026-12-15 16:43:15,App bugs and glitches
 G-01817e4b-6132-4e80-a337-92d6abc15d46,2026-12-15 16:43:15,Membership and promos
+A-14916925130,2026-12-15 16:59:03,Refunds and charges
+A-14916928849,2026-12-15 17:00:12,Easy and convenient
+A-14916932144,2026-12-15 17:01:12,App bugs and glitches
+A-14916940326,2026-12-15 17:03:38,Fees and prices
 G-285d1e7f-9d13-415b-a6df-4a8a1c98bbef,2026-12-15 17:07:23,Fees and prices
+A-14916956364,2026-12-15 17:08:28,Refunds and charges
+A-14916956364,2026-12-15 17:08:28,Fees and prices
+A-14916966716,2026-12-15 17:11:38,Easy and convenient
+A-14916974052,2026-12-15 17:13:51,Easy and convenient
+A-14916981562,2026-12-15 17:16:12,Late or slow delivery
+A-14916981562,2026-12-15 17:16:12,Drivers and couriers
+G-2a5d877e-04e2-44ee-8245-580947554d10,2026-12-15 17:18:15,Wrong or missing items
+G-2a5d877e-04e2-44ee-8245-580947554d10,2026-12-15 17:18:15,Drivers and couriers
+G-2a5d877e-04e2-44ee-8245-580947554d10,2026-12-15 17:18:15,Food quality
+G-fe90748e-748f-4eb8-86b1-67b7cdacf15a,2026-12-15 17:19:56,Grocery substitutions
+A-14917065577,2026-12-15 17:42:22,Easy and convenient
+G-9854f4ec-569f-4815-aa4c-3795ea136487,2026-12-15 17:43:51,Easy and convenient
+A-14917071219,2026-12-15 17:44:09,Customer support
+A-14917071219,2026-12-15 17:44:09,Easy and convenient
+A-14917086429,2026-12-15 17:48:56,App bugs and glitches
+G-f1bf43a9-0158-4bab-a47b-c05bb4e623b5,2026-12-15 17:48:57,Easy and convenient
+A-14917089891,2026-12-15 17:50:03,Easy and convenient
+G-3d53c5b5-3a57-4ed9-9f90-59f79799a413,2026-12-15 17:51:21,Easy and convenient
+G-7801a1e2-04e3-44fb-88fb-81a4ce5b78e1,2026-12-15 17:51:58,Wrong or missing items
+G-7801a1e2-04e3-44fb-88fb-81a4ce5b78e1,2026-12-15 17:51:58,Fees and prices
+G-7801a1e2-04e3-44fb-88fb-81a4ce5b78e1,2026-12-15 17:51:58,Customer support
+G-7801a1e2-04e3-44fb-88fb-81a4ce5b78e1,2026-12-15 17:51:58,Food quality
+G-79d7fd6f-2c5a-43ab-8a88-88869dfe0ac5,2026-12-15 18:01:52,Wrong or missing items
+G-79d7fd6f-2c5a-43ab-8a88-88869dfe0ac5,2026-12-15 18:01:52,Food quality
+A-14917140859,2026-12-15 18:06:15,Fees and prices
+A-14917140859,2026-12-15 18:06:15,Drivers and couriers
+G-a09c0af6-8425-4931-af2f-08be51c0f3da,2026-12-15 18:10:32,Membership and promos
+A-14917159533,2026-12-15 18:12:11,Refunds and charges
+A-14917159533,2026-12-15 18:12:11,Drivers and couriers
+A-14917159533,2026-12-15 18:12:11,Customer support
+A-14917174651,2026-12-15 18:17:00,Easy and convenient
+A-14917186340,2026-12-15 18:20:50,Wrong or missing items
+A-14917186340,2026-12-15 18:20:50,Refunds and charges
+A-14917186340,2026-12-15 18:20:50,Fees and prices
+A-14917186340,2026-12-15 18:20:50,Drivers and couriers
+A-14917186340,2026-12-15 18:20:50,Account and payment
+A-14917186340,2026-12-15 18:20:50,Membership and promos
+A-14917186340,2026-12-15 18:20:50,Food quality
+G-3ab1afed-fa62-4fc2-be36-6dc035ae231a,2026-12-15 18:22:40,Drivers and couriers
+A-14917204875,2026-12-15 18:26:53,Customer support
+A-14917212363,2026-12-15 18:29:19,Refunds and charges
+A-14917212363,2026-12-15 18:29:19,Fees and prices
+G-1bdbbe91-89eb-45df-9664-4a2edceb3fa4,2026-12-15 18:29:50,Late or slow delivery
+A-14917232022,2026-12-15 18:35:45,Drivers and couriers
+A-14917232022,2026-12-15 18:35:45,Customer support
+A-14917232022,2026-12-15 18:35:45,Grocery substitutions
+A-14917235322,2026-12-15 18:36:49,Late or slow delivery
+A-14917235322,2026-12-15 18:36:49,Refunds and charges
+A-14917235322,2026-12-15 18:36:49,Fees and prices
+A-14917237319,2026-12-15 18:37:29,Drivers and couriers
+A-14917237319,2026-12-15 18:37:29,Food quality
+G-3bfad42e-d0d6-4ea3-a1aa-9db0b72e5496,2026-12-15 18:38:19,Fees and prices
+A-14917296200,2026-12-15 18:56:51,Refunds and charges
+A-14917296200,2026-12-15 18:56:51,Fees and prices
+G-6dc4a436-d3ec-4e3b-9b3d-c8ea4e18f1e8,2026-12-15 19:01:20,Easy and convenient
+G-8c58e230-b078-4da5-9709-d6efeacf0bfe,2026-12-15 19:01:43,App bugs and glitches
+G-07be8435-471f-45f8-8427-d9cb72a8456d,2026-12-15 19:04:10,Customer support
+G-d69a0805-9117-41bf-8a60-3c7ea673163b,2026-12-15 19:04:28,Membership and promos
+A-14917326146,2026-12-15 19:06:45,Customer support
+G-903ddc12-97b1-46e4-9585-2737f61f21c6,2026-12-15 19:07:03,Easy and convenient
+G-0868d823-e06e-4978-a8e9-ed7ae24c7203,2026-12-15 19:09:08,Drivers and couriers
+G-033b3d08-97c4-4fa4-9742-412f9dc3c478,2026-12-15 19:10:52,Fees and prices
+G-033b3d08-97c4-4fa4-9742-412f9dc3c478,2026-12-15 19:10:52,Membership and promos
+A-14917348058,2026-12-15 19:14:01,Easy and convenient
+A-14917363616,2026-12-15 19:19:10,Late or slow delivery
+A-14917363616,2026-12-15 19:19:10,Drivers and couriers
+A-14917374426,2026-12-15 19:22:47,Fees and prices
+A-14917374426,2026-12-15 19:22:47,Drivers and couriers
+A-14917374426,2026-12-15 19:22:47,Customer support
+A-14917374426,2026-12-15 19:22:47,Membership and promos
+A-14917374426,2026-12-15 19:22:47,Grocery substitutions
+A-14917375353,2026-12-15 19:23:06,Fees and prices
+A-14917375353,2026-12-15 19:23:06,Drivers and couriers
+G-a99928a2-c8d7-4532-8e6b-3fdb1c63d419,2026-12-15 19:26:29,App bugs and glitches
+G-e59a17e6-c3cf-4bd1-a000-8d29dbd1f518,2026-12-15 19:26:59,Easy and convenient
+G-c85b9d2f-23b7-461e-9695-05b69a6730eb,2026-12-15 19:36:28,Drivers and couriers
+G-75e016e0-4011-4866-a98a-a439b76bcb1a,2026-12-15 19:40:03,Membership and promos
+A-14917430239,2026-12-15 19:41:25,Grocery substitutions
+G-7eb6f2ac-be29-4d48-9b52-e7a30985275c,2026-12-15 19:45:21,Drivers and couriers
+G-3f139e6f-1cab-4b9c-9817-6254c4641758,2026-12-15 19:49:08,Refunds and charges
+A-14917457519,2026-12-15 19:50:46,Membership and promos
+A-14917477480,2026-12-15 19:57:38,Easy and convenient
+A-14917496790,2026-12-15 20:04:08,Membership and promos
+G-76b2f7e4-c46b-4366-996a-f07efd7492b0,2026-12-15 20:05:02,App bugs and glitches
+G-76b2f7e4-c46b-4366-996a-f07efd7492b0,2026-12-15 20:05:02,Account and payment
+G-9fecbc36-b833-4558-8501-d461792bc0cb,2026-12-15 20:09:06,Late or slow delivery
+A-14917517512,2026-12-15 20:11:24,Fees and prices
+A-14917517512,2026-12-15 20:11:24,Easy and convenient
+A-14917529360,2026-12-15 20:15:30,Drivers and couriers
+A-14917553886,2026-12-15 20:24:04,Easy and convenient
+A-14917557587,2026-12-15 20:25:21,Late or slow delivery
+A-14917557587,2026-12-15 20:25:21,Drivers and couriers
+G-06e7fdd0-7f56-453b-bc4a-5306ac780d8f,2026-12-15 20:27:42,Easy and convenient
+G-26bfc850-3acf-43f4-8100-aaa89bea01f0,2026-12-15 20:32:27,Wrong or missing items
+G-26bfc850-3acf-43f4-8100-aaa89bea01f0,2026-12-15 20:32:27,Refunds and charges
+G-26bfc850-3acf-43f4-8100-aaa89bea01f0,2026-12-15 20:32:27,App bugs and glitches
+G-62e10682-63f9-4036-b70b-5085cdfa7281,2026-12-15 20:34:30,Wrong or missing items
+G-62e10682-63f9-4036-b70b-5085cdfa7281,2026-12-15 20:34:30,Refunds and charges
+G-62e10682-63f9-4036-b70b-5085cdfa7281,2026-12-15 20:34:30,Drivers and couriers
+G-62e10682-63f9-4036-b70b-5085cdfa7281,2026-12-15 20:34:30,Customer support
+G-62e10682-63f9-4036-b70b-5085cdfa7281,2026-12-15 20:34:30,Membership and promos
+G-62e10682-63f9-4036-b70b-5085cdfa7281,2026-12-15 20:34:30,Grocery substitutions
+G-35656d85-d071-4ac7-9428-c5cb3a557c23,2026-12-15 20:36:23,Refunds and charges
+A-14917591804,2026-12-15 20:37:24,Refunds and charges
+A-14917591804,2026-12-15 20:37:24,Membership and promos
+A-14917609427,2026-12-15 20:43:44,Fees and prices
+A-14917627137,2026-12-15 20:50:04,Drivers and couriers
+A-14917627137,2026-12-15 20:50:04,Easy and convenient
+G-394df4ed-f317-4291-9b18-600b12dc538e,2026-12-15 20:50:04,Late or slow delivery
+G-394df4ed-f317-4291-9b18-600b12dc538e,2026-12-15 20:50:04,Fees and prices
+G-394df4ed-f317-4291-9b18-600b12dc538e,2026-12-15 20:50:04,Drivers and couriers
+G-394df4ed-f317-4291-9b18-600b12dc538e,2026-12-15 20:50:04,App bugs and glitches
+A-14917629652,2026-12-15 20:50:58,Food quality
+G-d1e44652-651d-4449-85a0-337720371a34,2026-12-15 20:56:05,Refunds and charges
+G-d1e44652-651d-4449-85a0-337720371a34,2026-12-15 20:56:05,Fees and prices
+G-d1e44652-651d-4449-85a0-337720371a34,2026-12-15 20:56:05,Drivers and couriers
+G-d1e44652-651d-4449-85a0-337720371a34,2026-12-15 20:56:05,Food quality
+A-14917653415,2026-12-15 20:59:29,Drivers and couriers
+A-14917657950,2026-12-15 21:01:08,Refunds and charges
+A-14917657950,2026-12-15 21:01:08,Customer support
+G-8fea08e4-ac5d-4878-ae21-986c939d0448,2026-12-15 21:07:55,Late or slow delivery
+A-14917680115,2026-12-15 21:09:07,Easy and convenient
+A-14917700526,2026-12-15 21:16:28,Refunds and charges
+A-14917700526,2026-12-15 21:16:28,Drivers and couriers
+A-14917716630,2026-12-15 21:22:26,Fees and prices
+A-14917716630,2026-12-15 21:22:26,Membership and promos
+A-14917718845,2026-12-15 21:23:14,Customer support
+A-14917719622,2026-12-15 21:23:31,Grocery substitutions
+A-14917729146,2026-12-15 21:27:02,Membership and promos
+G-24a819f1-0ead-4bce-bea2-ce9c4dbaef7b,2026-12-15 21:27:18,Wrong or missing items
+G-24a819f1-0ead-4bce-bea2-ce9c4dbaef7b,2026-12-15 21:27:18,Refunds and charges
+G-92f2d5f1-1c62-4559-80b8-d63130a10fb4,2026-12-15 21:35:42,Refunds and charges
+G-92f2d5f1-1c62-4559-80b8-d63130a10fb4,2026-12-15 21:35:42,Fees and prices
+G-92f2d5f1-1c62-4559-80b8-d63130a10fb4,2026-12-15 21:35:42,Customer support
+G-92f2d5f1-1c62-4559-80b8-d63130a10fb4,2026-12-15 21:35:42,Account and payment
+G-92f2d5f1-1c62-4559-80b8-d63130a10fb4,2026-12-15 21:35:42,Membership and promos
+G-84e2809d-ebb1-4646-b5e5-209ee4123cfd,2026-12-15 21:38:24,Fees and prices
+G-84e2809d-ebb1-4646-b5e5-209ee4123cfd,2026-12-15 21:38:24,Drivers and couriers
+G-84e2809d-ebb1-4646-b5e5-209ee4123cfd,2026-12-15 21:38:24,Membership and promos
+G-664d3971-9cbc-48b1-8eb4-de5c968e4ae8,2026-12-15 21:42:22,Easy and convenient
+A-14917772690,2026-12-15 21:43:03,Wrong or missing items
+A-14917772690,2026-12-15 21:43:03,Refunds and charges
+A-14917772690,2026-12-15 21:43:03,Drivers and couriers
+A-14917772690,2026-12-15 21:43:03,Account and payment
+A-14917772690,2026-12-15 21:43:03,Membership and promos
+G-4f7e5b28-8606-4d65-a1dd-699d5d1cbe62,2026-12-15 21:46:47,Wrong or missing items
+G-f829e33c-725b-4c11-b63b-650fd75a4cd2,2026-12-15 21:47:02,Customer support
+G-ad37e30b-c680-4988-a0a3-a128ead78167,2026-12-15 21:59:25,Wrong or missing items
+G-ad37e30b-c680-4988-a0a3-a128ead78167,2026-12-15 21:59:25,Refunds and charges
+G-ad37e30b-c680-4988-a0a3-a128ead78167,2026-12-15 21:59:25,Customer support
+A-14917817158,2026-12-15 21:59:37,Membership and promos
+G-9547b514-f2e2-40c9-a987-d3b9b6dfb02d,2026-12-15 22:00:33,Fees and prices
+G-9547b514-f2e2-40c9-a987-d3b9b6dfb02d,2026-12-15 22:00:33,Membership and promos
+G-9547b514-f2e2-40c9-a987-d3b9b6dfb02d,2026-12-15 22:00:33,Grocery substitutions
+A-14917840224,2026-12-15 22:08:16,Customer support
+A-14917887160,2026-12-15 22:25:58,Easy and convenient
+A-14917890853,2026-12-15 22:27:23,Fees and prices
+G-ee461648-7271-4d74-aeaf-760fe66a2e02,2026-12-15 22:33:12,Wrong or missing items
+G-bdc5118b-8901-4dc4-a146-fcdcf1eb393b,2026-12-15 22:34:54,App bugs and glitches
+G-bdc5118b-8901-4dc4-a146-fcdcf1eb393b,2026-12-15 22:34:54,Account and payment
+A-14917912933,2026-12-15 22:35:44,Easy and convenient
+G-01a19bcb-bdcb-4526-ac86-a7f2f7b039d6,2026-12-15 22:36:37,Wrong or missing items
+A-14917922301,2026-12-15 22:39:13,Wrong or missing items
+A-14917922301,2026-12-15 22:39:13,Fees and prices
+A-14917922301,2026-12-15 22:39:13,Customer support
+A-14917924640,2026-12-15 22:40:09,Fees and prices
+A-14917924640,2026-12-15 22:40:09,Drivers and couriers
+G-9c3c4ba6-3b30-4423-803d-a9ef0a12cbee,2026-12-15 22:49:40,Customer support
+G-d7261b0d-14a7-4a0d-b428-5874437e89ec,2026-12-15 22:53:05,Late or slow delivery
+G-d7261b0d-14a7-4a0d-b428-5874437e89ec,2026-12-15 22:53:05,Drivers and couriers
+A-14917966994,2026-12-15 22:56:25,Easy and convenient
+A-14917990467,2026-12-15 23:04:49,Easy and convenient
+A-14917994048,2026-12-15 23:06:06,Refunds and charges
+A-14917994048,2026-12-15 23:06:06,Fees and prices
+A-14917994048,2026-12-15 23:06:06,Customer support
+A-14917994048,2026-12-15 23:06:06,Membership and promos
+G-4caa7ea6-2bb9-4bbc-bf86-69827ed64172,2026-12-15 23:07:52,Easy and convenient
+A-14917999884,2026-12-15 23:08:10,Fees and prices
+G-0d3f7f08-2ce8-42c6-8dec-4db4fd955cbf,2026-12-15 23:13:04,Easy and convenient
+A-14918027595,2026-12-15 23:18:11,Refunds and charges
+A-14918027595,2026-12-15 23:18:11,Drivers and couriers
+A-14918027595,2026-12-15 23:18:11,Customer support
+A-14918027595,2026-12-15 23:18:11,Membership and promos
+A-14918035332,2026-12-15 23:21:04,Fees and prices
+A-14918035332,2026-12-15 23:21:04,Membership and promos
+A-14918035332,2026-12-15 23:21:04,Easy and convenient
+A-14918053357,2026-12-15 23:27:40,Fees and prices
+A-14918053357,2026-12-15 23:27:40,Easy and convenient
+G-df41d77f-3f2a-4826-8860-e86c756d8060,2026-12-15 23:30:57,Fees and prices
+G-c1a6aad8-b26f-4d4b-b366-4b7cc3caf034,2026-12-15 23:31:11,Late or slow delivery
+G-c1a6aad8-b26f-4d4b-b366-4b7cc3caf034,2026-12-15 23:31:11,Refunds and charges
+G-c1a6aad8-b26f-4d4b-b366-4b7cc3caf034,2026-12-15 23:31:11,Account and payment
+A-14918077333,2026-12-15 23:36:23,Easy and convenient
+A-14918079640,2026-12-15 23:37:12,Refunds and charges
+A-14918079640,2026-12-15 23:37:12,Drivers and couriers
+A-14918079640,2026-12-15 23:37:12,Membership and promos
+G-aa07b06e-26e4-4b73-8fa3-5112bb8c00b9,2026-12-15 23:38:27,Food quality
+A-14918084115,2026-12-15 23:38:52,Wrong or missing items
+A-14918084115,2026-12-15 23:38:52,Fees and prices
+G-aa23c816-ad0b-417c-9301-a975af7572d0,2026-12-15 23:40:00,Easy and convenient
+A-14918093396,2026-12-15 23:42:17,Membership and promos
+A-14918093396,2026-12-15 23:42:17,Grocery substitutions
+A-14918093396,2026-12-15 23:42:17,Easy and convenient
+A-14918096877,2026-12-15 23:43:34,Refunds and charges
+A-14918096877,2026-12-15 23:43:34,Fees and prices
+A-14918100549,2026-12-15 23:44:57,Fees and prices
+A-14918100549,2026-12-15 23:44:57,Membership and promos
+G-c3c4da4f-3e44-4580-889d-bbbe93c67c49,2026-12-15 23:48:50,Late or slow delivery
+G-c3c4da4f-3e44-4580-889d-bbbe93c67c49,2026-12-15 23:48:50,Wrong or missing items
+G-c3c4da4f-3e44-4580-889d-bbbe93c67c49,2026-12-15 23:48:50,Refunds and charges
+G-c3c4da4f-3e44-4580-889d-bbbe93c67c49,2026-12-15 23:48:50,Drivers and couriers
+G-5e5634c1-4840-4dba-bf35-82de15495597,2026-12-15 23:49:27,Wrong or missing items
+G-5e5634c1-4840-4dba-bf35-82de15495597,2026-12-15 23:49:27,Refunds and charges
+G-5e5634c1-4840-4dba-bf35-82de15495597,2026-12-15 23:49:27,Drivers and couriers
+G-1d7caa17-4b29-469f-a081-31ed4485d829,2026-12-15 23:54:01,Refunds and charges
+G-1d7caa17-4b29-469f-a081-31ed4485d829,2026-12-15 23:54:01,Account and payment
+G-217f915c-c235-45b3-819c-3f7d80130fe0,2026-12-15 23:54:47,Wrong or missing items
+G-217f915c-c235-45b3-819c-3f7d80130fe0,2026-12-15 23:54:47,Refunds and charges
+G-217f915c-c235-45b3-819c-3f7d80130fe0,2026-12-15 23:54:47,Fees and prices
+G-217f915c-c235-45b3-819c-3f7d80130fe0,2026-12-15 23:54:47,Customer support
+A-14918127565,2026-12-15 23:54:53,Easy and convenient
+A-14918141440,2026-12-15 23:59:55,Fees and prices
+A-14918141440,2026-12-15 23:59:55,Drivers and couriers
+A-14918143289,2026-12-16 00:00:35,Easy and convenient
+G-a4440baf-10c3-44b5-af08-44d55e096377,2026-12-16 00:00:45,Fees and prices
+G-a4440baf-10c3-44b5-af08-44d55e096377,2026-12-16 00:00:45,Drivers and couriers
+G-a4440baf-10c3-44b5-af08-44d55e096377,2026-12-16 00:00:45,Customer support
+G-a4440baf-10c3-44b5-af08-44d55e096377,2026-12-16 00:00:45,Account and payment
+G-57f4e61e-3077-4ac9-a545-fd9410bb787f,2026-12-16 00:04:38,Easy and convenient
+A-14918156024,2026-12-16 00:05:16,Membership and promos
+A-14918156024,2026-12-16 00:05:16,Food quality
+A-14918160807,2026-12-16 00:06:58,Drivers and couriers
+A-14918160807,2026-12-16 00:06:58,Account and payment
+G-20801599-2525-4a2f-b05c-bb67ecef4b45,2026-12-16 00:07:08,Fees and prices
+G-20801599-2525-4a2f-b05c-bb67ecef4b45,2026-12-16 00:07:08,Drivers and couriers
+G-595d8922-1ecf-49e5-8865-2668b197816b,2026-12-16 00:09:41,Wrong or missing items
+G-595d8922-1ecf-49e5-8865-2668b197816b,2026-12-16 00:09:41,Customer support
+G-595d8922-1ecf-49e5-8865-2668b197816b,2026-12-16 00:09:41,Account and payment
+G-75238763-671b-4b1e-8563-c101435aab1f,2026-12-16 00:11:46,Customer support
+G-39bbe71d-5f5c-4622-b6b0-bf793a6d5162,2026-12-16 00:18:46,Membership and promos
+G-0c6a43e7-a725-4f1d-8d2e-b262db97e971,2026-12-16 00:28:08,Easy and convenient
+A-14918224054,2026-12-16 00:30:01,Fees and prices
+A-14918228545,2026-12-16 00:31:40,Food quality
+A-14918229349,2026-12-16 00:31:58,Late or slow delivery
+A-14918229349,2026-12-16 00:31:58,Food quality
+G-cce9b272-3f2c-40d5-84f6-f1ce0d3bcde7,2026-12-16 00:35:01,Fees and prices
+G-cce9b272-3f2c-40d5-84f6-f1ce0d3bcde7,2026-12-16 00:35:01,Drivers and couriers
+G-cce9b272-3f2c-40d5-84f6-f1ce0d3bcde7,2026-12-16 00:35:01,Account and payment
+G-cce9b272-3f2c-40d5-84f6-f1ce0d3bcde7,2026-12-16 00:35:01,Membership and promos
+A-14918260531,2026-12-16 00:43:19,Account and payment
+A-14918269897,2026-12-16 00:46:47,Drivers and couriers
+A-14918269897,2026-12-16 00:46:47,Easy and convenient
+G-2465a165-5fcc-43dc-b609-890340a03478,2026-12-16 00:47:35,Easy and convenient
+G-100c1f06-7683-4641-afa0-cdf535ccace4,2026-12-16 00:48:05,Drivers and couriers
+A-14918274916,2026-12-16 00:48:37,Drivers and couriers
+A-14918274916,2026-12-16 00:48:37,Membership and promos
+G-d8b1e3fd-25c6-445e-8f33-49ff77e77a4a,2026-12-16 00:52:55,Account and payment
+G-1b429dbf-5629-4133-89d2-8a18eb1086d5,2026-12-16 00:55:18,Late or slow delivery
+G-1b429dbf-5629-4133-89d2-8a18eb1086d5,2026-12-16 00:55:18,Fees and prices
+G-1b429dbf-5629-4133-89d2-8a18eb1086d5,2026-12-16 00:55:18,Membership and promos
+G-1b429dbf-5629-4133-89d2-8a18eb1086d5,2026-12-16 00:55:18,Food quality
+A-14918296033,2026-12-16 00:56:24,Drivers and couriers
+A-14918301047,2026-12-16 00:58:13,Late or slow delivery
+A-14918301047,2026-12-16 00:58:13,Refunds and charges
+A-14918301047,2026-12-16 00:58:13,Customer support
+G-394fe605-4801-4890-938a-94fea966de9e,2026-12-16 01:01:13,Refunds and charges
+G-394fe605-4801-4890-938a-94fea966de9e,2026-12-16 01:01:13,Fees and prices
+G-e44786f1-cae8-49dc-8ae7-81b6e840deef,2026-12-16 01:04:46,Late or slow delivery
+G-e44786f1-cae8-49dc-8ae7-81b6e840deef,2026-12-16 01:04:46,Refunds and charges
+G-e44786f1-cae8-49dc-8ae7-81b6e840deef,2026-12-16 01:04:46,Membership and promos
+A-14918320474,2026-12-16 01:05:18,Fees and prices
+G-365aa414-997e-4be2-b827-00f1cd3afa29,2026-12-16 01:05:28,Drivers and couriers
+A-14918322815,2026-12-16 01:06:09,Easy and convenient
+G-051a3ac7-d546-49e5-a27c-073a9e484242,2026-12-16 01:06:51,Easy and convenient
+G-e995fa15-d6fc-4f79-a5a9-00d13eb8861d,2026-12-16 01:07:18,Wrong or missing items
+G-e995fa15-d6fc-4f79-a5a9-00d13eb8861d,2026-12-16 01:07:18,Customer support
+G-cea6bcdf-b92b-4996-82a8-0dc45b32bdba,2026-12-16 01:09:33,Customer support
+G-d2dcdbde-e954-4384-b5d5-ca83109d5318,2026-12-16 01:22:23,Drivers and couriers
+G-2a4625a1-1e0d-4b60-8432-8f39f2935185,2026-12-16 01:26:55,Fees and prices
+G-2a4625a1-1e0d-4b60-8432-8f39f2935185,2026-12-16 01:26:55,Drivers and couriers
+G-32835aa9-b22f-4f23-b8c8-87dbadf80eba,2026-12-16 01:30:02,Fees and prices
+A-14918389424,2026-12-16 01:30:39,Fees and prices
+A-14918420061,2026-12-16 01:42:17,Drivers and couriers
+G-397c4121-f7ac-4c4c-9ba6-182d5353e3fb,2026-12-16 01:44:10,Refunds and charges
+G-397c4121-f7ac-4c4c-9ba6-182d5353e3fb,2026-12-16 01:44:10,Drivers and couriers
+G-397c4121-f7ac-4c4c-9ba6-182d5353e3fb,2026-12-16 01:44:10,Customer support
+G-03585b21-12fa-4780-a4a4-6e05eebd8a7b,2026-12-16 01:44:40,Drivers and couriers
+G-03585b21-12fa-4780-a4a4-6e05eebd8a7b,2026-12-16 01:44:40,Customer support
+G-afa83df3-7955-4de3-a396-83fad7904ce7,2026-12-16 01:45:19,Easy and convenient
+G-e5d25c23-62b4-41d0-b12c-d7862eb50f6a,2026-12-16 01:46:30,Late or slow delivery
+G-e5d25c23-62b4-41d0-b12c-d7862eb50f6a,2026-12-16 01:46:30,Refunds and charges
+G-e5d25c23-62b4-41d0-b12c-d7862eb50f6a,2026-12-16 01:46:30,Fees and prices
+G-e5d25c23-62b4-41d0-b12c-d7862eb50f6a,2026-12-16 01:46:30,Drivers and couriers
+G-e5d25c23-62b4-41d0-b12c-d7862eb50f6a,2026-12-16 01:46:30,Customer support
+G-e5d25c23-62b4-41d0-b12c-d7862eb50f6a,2026-12-16 01:46:30,Membership and promos
+G-e5d25c23-62b4-41d0-b12c-d7862eb50f6a,2026-12-16 01:46:30,Grocery substitutions
+A-14918462073,2026-12-16 01:58:14,Easy and convenient
+G-720fa4ac-a90f-45df-aec8-57dc21a8b716,2026-12-16 01:58:34,Fees and prices
+G-720fa4ac-a90f-45df-aec8-57dc21a8b716,2026-12-16 01:58:34,Account and payment
+A-14918471234,2026-12-16 02:01:46,Food quality
+A-14918473695,2026-12-16 02:02:42,Wrong or missing items
+A-14918473695,2026-12-16 02:02:42,Refunds and charges
+A-14918473695,2026-12-16 02:02:42,Fees and prices
+A-14918473695,2026-12-16 02:02:42,Drivers and couriers
+A-14918473695,2026-12-16 02:02:42,Account and payment
+G-af4ac810-77f3-4e94-bc30-556d7a2ff5f9,2026-12-16 02:05:06,Fees and prices
+G-af4ac810-77f3-4e94-bc30-556d7a2ff5f9,2026-12-16 02:05:06,App bugs and glitches
+A-14918481040,2026-12-16 02:05:30,Fees and prices
+G-34d18afa-3d38-4adc-96bc-eb1d87ad7fbc,2026-12-16 02:09:39,Fees and prices
+G-34d18afa-3d38-4adc-96bc-eb1d87ad7fbc,2026-12-16 02:09:39,Drivers and couriers
+G-b1d53303-13f6-407b-b1aa-79004d49b6e0,2026-12-16 02:10:54,Easy and convenient
+G-dbc4fbbe-6dfd-4fff-acad-2a456b9cb10c,2026-12-16 02:15:48,Customer support
+A-14918516219,2026-12-16 02:19:11,Refunds and charges
+A-14918516219,2026-12-16 02:19:11,Membership and promos
+G-3e2d1eed-c400-404b-b505-ec6eb60a0bf6,2026-12-16 02:22:36,Fees and prices
+G-3e2d1eed-c400-404b-b505-ec6eb60a0bf6,2026-12-16 02:22:36,Drivers and couriers
+A-14918525814,2026-12-16 02:22:56,Easy and convenient
+G-f68d3655-c192-405a-9d99-8ca3d9897b1f,2026-12-16 02:23:16,Late or slow delivery
+G-f68d3655-c192-405a-9d99-8ca3d9897b1f,2026-12-16 02:23:16,Customer support
+G-f68d3655-c192-405a-9d99-8ca3d9897b1f,2026-12-16 02:23:16,Food quality
+G-a44ec67d-1f98-4b3c-960e-fc81c896e9d2,2026-12-16 02:46:32,Late or slow delivery
+G-53621220-a929-45a0-9f20-3c9dfcd9abc5,2026-12-16 02:57:08,Fees and prices
+G-53621220-a929-45a0-9f20-3c9dfcd9abc5,2026-12-16 02:57:08,Drivers and couriers
+A-14918618499,2026-12-16 02:59:43,Refunds and charges
+A-14918618499,2026-12-16 02:59:43,Fees and prices
+A-14918618499,2026-12-16 02:59:43,Drivers and couriers
+A-14918627640,2026-12-16 03:02:52,Fees and prices
+A-14918632402,2026-12-16 03:04:33,Fees and prices
+A-14918632402,2026-12-16 03:04:33,Customer support
+A-14918633811,2026-12-16 03:05:03,Customer support
+G-448f7aec-4ce2-4249-acdc-cbc0f13fbd6b,2026-12-16 03:07:01,Refunds and charges
+G-448f7aec-4ce2-4249-acdc-cbc0f13fbd6b,2026-12-16 03:07:01,Fees and prices
+G-448f7aec-4ce2-4249-acdc-cbc0f13fbd6b,2026-12-16 03:07:01,Drivers and couriers
+G-448f7aec-4ce2-4249-acdc-cbc0f13fbd6b,2026-12-16 03:07:01,Grocery substitutions
+A-14918639981,2026-12-16 03:07:16,Fees and prices
+G-5485d6d7-8dbc-42f8-a44b-be2e2d927b67,2026-12-16 03:10:54,Refunds and charges
+G-5485d6d7-8dbc-42f8-a44b-be2e2d927b67,2026-12-16 03:10:54,Customer support
+G-5485d6d7-8dbc-42f8-a44b-be2e2d927b67,2026-12-16 03:10:54,Membership and promos
+A-14918707244,2026-12-16 03:33:19,Refunds and charges
+G-843014ba-79ee-44d5-baac-308dfa42ed93,2026-12-16 03:38:14,Drivers and couriers
+A-14918727848,2026-12-16 03:41:46,Fees and prices
+A-14918731171,2026-12-16 03:43:07,Wrong or missing items
+A-14918731171,2026-12-16 03:43:07,Fees and prices
+A-14918731171,2026-12-16 03:43:07,Drivers and couriers
+G-865b4a54-e492-4038-a005-5ab62bbc4b27,2026-12-16 03:52:15,Refunds and charges
+G-865b4a54-e492-4038-a005-5ab62bbc4b27,2026-12-16 03:52:15,Drivers and couriers
+G-865b4a54-e492-4038-a005-5ab62bbc4b27,2026-12-16 03:52:15,Customer support
+G-865b4a54-e492-4038-a005-5ab62bbc4b27,2026-12-16 03:52:15,Account and payment
+G-865b4a54-e492-4038-a005-5ab62bbc4b27,2026-12-16 03:52:15,Membership and promos
+G-0b15cc49-441e-4fdc-b228-13ce16446496,2026-12-16 03:54:15,Fees and prices
+G-0b15cc49-441e-4fdc-b228-13ce16446496,2026-12-16 03:54:15,Food quality
+G-7c589f89-da37-4d5e-8d5b-6abe553fc300,2026-12-16 03:54:38,Easy and convenient
+A-14918763086,2026-12-16 03:56:13,Fees and prices
+A-14918783248,2026-12-16 04:04:25,Fees and prices
+G-6fbaa66d-de64-4968-920b-9743ed7c2dd3,2026-12-16 04:36:30,Refunds and charges
+G-6fbaa66d-de64-4968-920b-9743ed7c2dd3,2026-12-16 04:36:30,Fees and prices
+G-e3e06576-97b0-4c1c-8190-4ed458b5f89e,2026-12-16 04:42:16,Late or slow delivery
+G-e3e06576-97b0-4c1c-8190-4ed458b5f89e,2026-12-16 04:42:16,Wrong or missing items
+G-e3e06576-97b0-4c1c-8190-4ed458b5f89e,2026-12-16 04:42:16,Refunds and charges
+G-e3e06576-97b0-4c1c-8190-4ed458b5f89e,2026-12-16 04:42:16,Customer support
+G-d67eee06-abda-415a-86da-3486ce58de9b,2026-12-16 04:50:16,Wrong or missing items
+G-d67eee06-abda-415a-86da-3486ce58de9b,2026-12-16 04:50:16,Customer support
+G-d67eee06-abda-415a-86da-3486ce58de9b,2026-12-16 04:50:16,Food quality
+G-5401abfd-c91f-4cf8-9684-14521f21bf35,2026-12-16 06:03:18,Refunds and charges
+G-5401abfd-c91f-4cf8-9684-14521f21bf35,2026-12-16 06:03:18,Customer support
+G-5401abfd-c91f-4cf8-9684-14521f21bf35,2026-12-16 06:03:18,Food quality
+G-bc8d97dd-1ce1-4c20-8d8f-9cced313a5e7,2026-12-16 06:12:58,Fees and prices
+G-b56f1956-4eb4-4c4b-ab93-7f212b31b196,2026-12-16 06:30:38,Fees and prices
+G-5f88013f-0f77-4ccf-b911-cf8981c86c73,2026-12-16 06:39:05,Easy and convenient
+G-09675a0f-9d1d-468c-8308-03bdc834075b,2026-12-16 06:41:24,Late or slow delivery
+G-09675a0f-9d1d-468c-8308-03bdc834075b,2026-12-16 06:41:24,Refunds and charges
+G-09675a0f-9d1d-468c-8308-03bdc834075b,2026-12-16 06:41:24,Fees and prices
+G-0a255485-1cf6-4139-ac26-efd1722915ad,2026-12-16 07:02:51,Fees and prices
+G-d5a65262-a241-4aae-af47-f9bd8ec04995,2026-12-16 07:04:50,Refunds and charges
+G-d5a65262-a241-4aae-af47-f9bd8ec04995,2026-12-16 07:04:50,Food quality
+G-e92fbfc6-744c-4044-b9a2-7da61a9688ec,2026-12-16 08:19:02,Refunds and charges
+G-e92fbfc6-744c-4044-b9a2-7da61a9688ec,2026-12-16 08:19:02,Fees and prices
+G-66b2db9e-3882-4c0a-b5a3-366724864980,2026-12-16 08:22:50,Food quality
+G-1bf81e1c-5778-46ff-818b-eabb07d60c53,2026-12-16 08:29:03,Refunds and charges
+G-1bf81e1c-5778-46ff-818b-eabb07d60c53,2026-12-16 08:29:03,Membership and promos
+G-608b8d72-2106-4c56-a62b-97fdb3f0dfb2,2026-12-16 09:41:08,Refunds and charges
+G-608b8d72-2106-4c56-a62b-97fdb3f0dfb2,2026-12-16 09:41:08,Drivers and couriers
+G-608b8d72-2106-4c56-a62b-97fdb3f0dfb2,2026-12-16 09:41:08,App bugs and glitches
+G-83623dc0-568f-4e73-961e-342aad2cb536,2026-12-16 10:06:33,Customer support
+G-83623dc0-568f-4e73-961e-342aad2cb536,2026-12-16 10:06:33,Account and payment
+G-f4b97624-5431-4cc8-b388-0fa379be2147,2026-12-16 10:19:59,Refunds and charges
+G-f4b97624-5431-4cc8-b388-0fa379be2147,2026-12-16 10:19:59,Drivers and couriers
+G-4df3fa34-6aec-47c9-81a5-cb29814c96fd,2026-12-16 10:37:37,Customer support
+G-4df3fa34-6aec-47c9-81a5-cb29814c96fd,2026-12-16 10:37:37,Membership and promos
+G-64463c17-934a-43b5-a856-24dd4fbc3f46,2026-12-16 10:40:57,Membership and promos
+G-64463c17-934a-43b5-a856-24dd4fbc3f46,2026-12-16 10:40:57,Easy and convenient
+G-a61ce560-e96c-4a8c-adc1-cdd8cff6a9c9,2026-12-16 10:50:31,Customer support
+G-1976809e-afb4-4529-b990-476a25eccee6,2026-12-16 11:19:45,Easy and convenient
+G-4100a0d4-082a-4e4a-9f59-7ad2eecce9dc,2026-12-16 11:21:03,Fees and prices
+G-4100a0d4-082a-4e4a-9f59-7ad2eecce9dc,2026-12-16 11:21:03,Membership and promos
+G-4100a0d4-082a-4e4a-9f59-7ad2eecce9dc,2026-12-16 11:21:03,Grocery substitutions
+G-d0f50d96-e79e-46cb-8729-96ba4b682190,2026-12-16 11:22:17,Wrong or missing items
+G-d0f50d96-e79e-46cb-8729-96ba4b682190,2026-12-16 11:22:17,Refunds and charges
+G-e27897eb-04db-470a-876c-eef1045eba4a,2026-12-16 12:16:39,Food quality
